@@ -91,13 +91,29 @@ for (const [id, titles] of Object.entries(catalog.categories ?? {})) {
 const candidates = (catalog.plugins ?? []).filter((entry) => typeof entry.npm === 'string' && entry.npm !== '')
 log(`catalog: ${catalog.plugins?.length ?? 0} entries, ${candidates.length} with an npm package`)
 
+// 索引以 npm 包名为唯一键：目录里多条记录指向同一个包名（例如主仓库与 bot 变体共用包名）时，
+// 生成的索引会因重名被 format-1 校验器整份拒绝。这里按目录顺序去重，保留先出现的一条。
+const seenPackages = new Set()
+const uniqueCandidates = []
+let duplicates = 0
+for (const entry of candidates) {
+  if (seenPackages.has(entry.npm)) {
+    duplicates += 1
+    log(`duplicate skipped: ${entry.npm} (${entry.url ?? entry.owner ?? 'unknown'})`)
+    continue
+  }
+  seenPackages.add(entry.npm)
+  uniqueCandidates.push(entry)
+}
+if (duplicates > 0) log(`dedupe: kept the first occurrence of each npm name, skipped ${duplicates} duplicate entries`)
+
 const plugins = []
 const skipped = { notFound: 0, noBundle: 0, noVersion: 0, noTimestamp: 0 }
 
 let cursor = 0
 async function worker() {
-  while (cursor < candidates.length) {
-    const entry = candidates[cursor]
+  while (cursor < uniqueCandidates.length) {
+    const entry = uniqueCandidates[cursor]
     cursor += 1
     let packument
     try {
@@ -200,5 +216,5 @@ if (flag('check')) {
 
 await writeFile(out, `${JSON.stringify(document, undefined, 1)}\n`)
 log(`wrote ${out}: ${plugins.length} plugins`)
-log(`skipped: ${JSON.stringify(skipped)}`)
+log(`skipped: ${JSON.stringify({ ...skipped, duplicate: duplicates })}`)
 if (existsSync(out)) log(`size: ${(await readFile(out)).length} bytes`)
