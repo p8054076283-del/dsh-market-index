@@ -5,8 +5,8 @@
   "zh": "DSH 社区插件大全"
  },
  "description": {
-  "en": "Generated from the awesome-dsh-plugin catalog (16552 entries): npm bundles whose manifest declares dsh.bundle. Inclusion is not a security review.",
-  "zh": "由 awesome-dsh-plugin 目录（16552 条）生成：只收录 manifest 声明了 dsh.bundle 的 npm 组合包。收录不代表安全审查。"
+  "en": "Generated from the awesome-dsh-plugin catalog (16706 entries): npm bundles whose manifest declares dsh.bundle. Inclusion is not a security review.",
+  "zh": "由 awesome-dsh-plugin 目录（16706 条）生成：只收录 manifest 声明了 dsh.bundle 的 npm 组合包。收录不代表安全审查。"
  },
  "metadata": {
   "categories": {
@@ -1109,8 +1109,8 @@
    },
    "versions": [
     {
-     "version": "0.13.4",
-     "publishTimestamp": 1794407274,
+     "version": "0.16.3",
+     "publishTimestamp": 1797797578,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -1617,8 +1617,8 @@
    },
    "versions": [
     {
-     "version": "0.15.2",
-     "publishTimestamp": 1797325633,
+     "version": "0.15.3",
+     "publishTimestamp": 1797820089,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -1646,8 +1646,8 @@
    },
    "versions": [
     {
-     "version": "1.10.1",
-     "publishTimestamp": 1797689467,
+     "version": "1.11.0",
+     "publishTimestamp": 1797836370,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -1675,8 +1675,8 @@
    },
    "versions": [
     {
-     "version": "0.28.0",
-     "publishTimestamp": 1797176154,
+     "version": "0.28.1",
+     "publishTimestamp": 1797821099,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -1704,8 +1704,8 @@
    },
    "versions": [
     {
-     "version": "3.3.3",
-     "publishTimestamp": 1797590903,
+     "version": "3.4.0",
+     "publishTimestamp": 1797836569,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -1878,8 +1878,8 @@
    },
    "versions": [
     {
-     "version": "0.14.0",
-     "publishTimestamp": 1797756515,
+     "version": "0.14.1",
+     "publishTimestamp": 1797790114,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -2719,8 +2719,8 @@
    },
    "versions": [
     {
-     "version": "2.0.1",
-     "publishTimestamp": 1797683569,
+     "version": "2.1.0",
+     "publishTimestamp": 1797758644,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -3787,8 +3787,8 @@
    "homepage": "https://github.com/beacon-ai-labs/dsh-explore",
    "author": "beacon-ai-labs",
    "description": {
-    "en": "Find inspiration in DSH Explore’s gallery of interactive AI projects, search in chat, try games, 3D scenes and charts in the sidebar, and use Remix on supported projects to draft prompts that credit the creators.",
-    "zh": "在 DSH Explore 的 AI 作品库找灵感，用对话搜索互动作品，在侧边栏试玩小游戏、探索 3D 场景和交互图表，还能用「制作同款」将支持改编的作品转为带原作者署名和链接的提示词草稿。"
+    "en": "Discover and preview interactive AI games, 3D scenes, and charts in DeepSeek Harness; search in chat and draft credited Remix prompts for supported projects.",
+    "zh": "在 DeepSeek Harness 中发现与预览交互式 AI 游戏、3D 场景和图表，在对话中搜索，并为支持的作品生成注明原创者的 Remix 提示词。"
    },
    "repository": {
     "url": "https://github.com/beacon-ai-labs/dsh-explore"
@@ -4167,8 +4167,8 @@
    },
    "versions": [
     {
-     "version": "1.0.6",
-     "publishTimestamp": 1792347953,
+     "version": "1.0.7",
+     "publishTimestamp": 1797837370,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -4225,8 +4225,8 @@
    },
    "versions": [
     {
-     "version": "0.1.1",
-     "publishTimestamp": 1796780562,
+     "version": "0.1.2",
+     "publishTimestamp": 1797825658,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -4892,8 +4892,8 @@
    },
    "versions": [
     {
-     "version": "0.8.25",
-     "publishTimestamp": 1797653024,
+     "version": "0.8.26",
+     "publishTimestamp": 1797765051,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -5620,8 +5620,8 @@
    },
    "versions": [
     {
-     "version": "0.18.2",
-     "publishTimestamp": 1797317209,
+     "version": "0.21.0",
+     "publishTimestamp": 1797846192,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -5707,8 +5707,8 @@
    },
    "versions": [
     {
-     "version": "0.4.18",
-     "publishTimestamp": 1796669226,
+     "version": "0.4.19",
+     "publishTimestamp": 1797784357,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -5968,8 +5968,8 @@
    },
    "versions": [
     {
-     "version": "0.4.14",
-     "publishTimestamp": 1797066883,
+     "version": "0.4.15",
+     "publishTimestamp": 1797839671,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -5997,8 +5997,8 @@
    },
    "versions": [
     {
-     "version": "0.0.50",
-     "publishTimestamp": 1797473844,
+     "version": "0.0.51",
+     "publishTimestamp": 1797835606,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -6287,8 +6287,8 @@
    },
    "versions": [
     {
-     "version": "2.2.0",
-     "publishTimestamp": 1797660231,
+     "version": "2.4.0",
+     "publishTimestamp": 1797779298,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7044,8 +7044,8 @@
    },
    "versions": [
     {
-     "version": "0.2.0",
-     "publishTimestamp": 1787733820,
+     "version": "0.3.0",
+     "publishTimestamp": 1797798230,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7073,8 +7073,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1787584419,
+     "version": "0.2.0",
+     "publishTimestamp": 1797798234,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7102,8 +7102,8 @@
    },
    "versions": [
     {
-     "version": "0.2.0",
-     "publishTimestamp": 1787733826,
+     "version": "0.3.0",
+     "publishTimestamp": 1797798591,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7115,35 +7115,6 @@
     "sortKeys": {
      "stars": 7,
      "downloads": 790
-    }
-   }
-  },
-  {
-   "name": "@creait/dsh-tailnet-gateway",
-   "homepage": "https://github.com/CREAIT-nl/dsh-plugins/tree/main/tailnet-gateway",
-   "author": "CREAIT-nl",
-   "description": {
-    "en": "Identity-gated Tailscale access to the Web GUI with dsh still bound to loopback: a 127.0.0.1 proxy published by `tailscale serve` admits a request only when the Tailscale login it stamps is allowed, with an optional per-device allowlist, so the privileged /api methods behind the loopback check — Settings, Models, Plugins — answer without dsh being told to trust a remote host.",
-    "zh": "在 dsh 仍绑定回环地址的前提下，为 Web 界面提供基于身份的 Tailscale 访问：由 `tailscale serve` 对外发布的 127.0.0.1 代理，仅当其标记的 Tailscale 登录账号在允许列表内时才放行请求，并可另按设备白名单限制；这样受回环检查保护的特权 /api 方法（设置、模型、插件）无需让 dsh 信任远程主机即可正常响应。"
-   },
-   "repository": {
-    "url": "https://github.com/CREAIT-nl/dsh-plugins/tree/main/tailnet-gateway"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1787733717,
-     "source": {
-      "type": "npm",
-      "registry": "https://registry.npmmirror.com"
-     }
-    }
-   ],
-   "metadata": {
-    "category": "remote",
-    "sortKeys": {
-     "stars": 7,
-     "downloads": 504
     }
    }
   },
@@ -7160,8 +7131,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1787577866,
+     "version": "0.2.0",
+     "publishTimestamp": 1797798894,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7189,8 +7160,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1787577869,
+     "version": "0.2.0",
+     "publishTimestamp": 1797798867,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7199,35 +7170,6 @@
    ],
    "metadata": {
     "category": "market",
-    "sortKeys": {
-     "stars": 7,
-     "downloads": 717
-    }
-   }
-  },
-  {
-   "name": "@creait/dsh-tool-disclosure",
-   "homepage": "https://github.com/CREAIT-nl/dsh-plugins/tree/main/tool-disclosure",
-   "author": "CREAIT-nl",
-   "description": {
-    "en": "Progressive tool disclosure: a deferred tool group costs one catalog line instead of its full schemas until the model loads it with tool_search, with one switch per group in Settings and each group measured against the live registry.",
-    "zh": "渐进式工具披露：被延后的工具组在每次请求中只占目录里的一行，模型用 tool_search 加载后才拿到完整 schema；设置页为每个组提供一个开关，各组开销按当前工具注册表实测。"
-   },
-   "repository": {
-    "url": "https://github.com/CREAIT-nl/dsh-plugins/tree/main/tool-disclosure"
-   },
-   "versions": [
-    {
-     "version": "0.1.0",
-     "publishTimestamp": 1787577871,
-     "source": {
-      "type": "npm",
-      "registry": "https://registry.npmmirror.com"
-     }
-    }
-   ],
-   "metadata": {
-    "category": "tools",
     "sortKeys": {
      "stars": 7,
      "downloads": 717
@@ -7247,8 +7189,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1787577873,
+     "version": "0.1.1",
+     "publishTimestamp": 1797798902,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -7677,16 +7619,16 @@
    "homepage": "https://github.com/cyrus-xc/better-ego-browser",
    "author": "cyrus-xc",
    "description": {
-    "en": "macOS and Windows derivative of the official ego lite DSH plugin (@ego-lite/dsh-plugin, citrolabs/ego-lite) that cannot be installed alongside it: connects DeepSeek Harness to the installed ego lite app through authenticated loopback HTTP for task spaces, navigation, page reading, clicks, form input and screenshots.",
-    "zh": "ego lite 官方 DSH 插件（@ego-lite/dsh-plugin，citrolabs/ego-lite）的 macOS 和 Windows 衍生版，不能与官方插件同装：通过带认证的本机 HTTP 连接本机已安装的 ego lite，提供任务空间、导航、页面读取、点击、表单输入和截图。"
+    "en": "macOS and Windows derivative of the official ego lite DSH plugin (@ego-lite/dsh-plugin, citrolabs/ego-lite) that cannot be installed alongside it: connects DeepSeek Harness (0.2.x–0.3.x, Standard and PTC modes) to the installed ego lite app over authenticated loopback HTTP for task spaces, navigation, snapshots, clicks, form input and screenshots.",
+    "zh": "ego lite 官方 DSH 插件（@ego-lite/dsh-plugin，citrolabs/ego-lite）的 macOS 和 Windows 衍生版，不能与官方插件同装：兼容 DSH 0.2.x–0.3.x（Standard / PTC 模式），通过带认证的本机 HTTP 连接本机已安装的 ego lite，提供任务空间、导航、快照、点击、表单输入和截图。"
    },
    "repository": {
     "url": "https://github.com/cyrus-xc/better-ego-browser"
    },
    "versions": [
     {
-     "version": "0.4.0",
-     "publishTimestamp": 1796298134,
+     "version": "0.5.0",
+     "publishTimestamp": 1797717711,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -8024,6 +7966,35 @@
    }
   },
   {
+   "name": "@ddweidong/dsh-conversation-manager",
+   "homepage": "https://github.com/DDweidong/dsh-conversation-manager",
+   "author": "DDweidong",
+   "description": {
+    "en": "Organize conversations into main and side branches, add assistant answers as decisions with optional notes, create memory-carrying sessions, and manually compact context.",
+    "zh": "将对话整理成主线与旁支，把 AI 回答添加为带可选备注的决策，创建继承所选上下文的记忆会话，并手动压缩上下文。"
+   },
+   "repository": {
+    "url": "https://github.com/DDweidong/dsh-conversation-manager"
+   },
+   "versions": [
+    {
+     "version": "0.2.0",
+     "publishTimestamp": 1797833164,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "session",
+    "sortKeys": {
+     "stars": 0,
+     "downloads": 225
+    }
+   }
+  },
+  {
    "name": "@decodo/dsh-web-fetch",
    "homepage": "https://github.com/Decodo/dsh-web-fetch",
    "author": "Decodo",
@@ -8181,8 +8152,8 @@
    },
    "versions": [
     {
-     "version": "0.9.2",
-     "publishTimestamp": 1797241105,
+     "version": "0.9.3",
+     "publishTimestamp": 1797845707,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -9521,8 +9492,8 @@
    },
    "versions": [
     {
-     "version": "0.4.23",
-     "publishTimestamp": 1797604388,
+     "version": "0.4.26",
+     "publishTimestamp": 1797848793,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -9708,6 +9679,35 @@
     "sortKeys": {
      "stars": 1,
      "downloads": 689
+    }
+   }
+  },
+  {
+   "name": "@dsh-agent-toolchain/dsh-memory",
+   "homepage": "https://github.com/lemonmmice/dsh-agent-toolchain/tree/main/plugins/dsh-memory",
+   "author": "lemonmmice",
+   "description": {
+    "en": "Save verified facts with evidence and reusable lessons in SQLite, then recall them across coding sessions by project, key or full-text search. Optional remote embeddings support vector retrieval. Windows x64 with Node.js 24.",
+    "zh": "将有证据的事实和可复用的经验分别保存到 SQLite，新会话可按项目、键名或全文检索找回。可选远程嵌入模型进行向量检索，适用于 Windows x64 和 Node.js 24。"
+   },
+   "repository": {
+    "url": "https://github.com/lemonmmice/dsh-agent-toolchain/tree/main/plugins/dsh-memory"
+   },
+   "versions": [
+    {
+     "version": "1.1.0",
+     "publishTimestamp": 1797828998,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "memory",
+    "sortKeys": {
+     "stars": 3,
+     "downloads": 247
     }
    }
   },
@@ -10536,8 +10536,8 @@
    },
    "versions": [
     {
-     "version": "0.13.0",
-     "publishTimestamp": 1797327741,
+     "version": "0.13.1",
+     "publishTimestamp": 1797775078,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -10565,8 +10565,8 @@
    },
    "versions": [
     {
-     "version": "1.5.0",
-     "publishTimestamp": 1797330581,
+     "version": "1.5.2",
+     "publishTimestamp": 1797845405,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -11203,8 +11203,8 @@
    },
    "versions": [
     {
-     "version": "1.7.3",
-     "publishTimestamp": 1797751047,
+     "version": "1.7.4",
+     "publishTimestamp": 1797818862,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -11725,8 +11725,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1796023184,
+     "version": "0.1.1",
+     "publishTimestamp": 1797765083,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -11783,8 +11783,8 @@
    },
    "versions": [
     {
-     "version": "0.6.5",
-     "publishTimestamp": 1794469881,
+     "version": "0.6.10",
+     "publishTimestamp": 1797758553,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -11899,8 +11899,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1796022521,
+     "version": "0.1.1",
+     "publishTimestamp": 1797765068,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -12015,8 +12015,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1796118368,
+     "version": "0.1.1",
+     "publishTimestamp": 1797765993,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -12131,8 +12131,8 @@
    },
    "versions": [
     {
-     "version": "0.18.16",
-     "publishTimestamp": 1797433407,
+     "version": "0.18.17",
+     "publishTimestamp": 1797776138,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -13613,6 +13613,38 @@
    }
   },
   {
+   "name": "@fluxvita/saveslot-dsh-plugin",
+   "homepage": "https://github.com/fluxvita/saveslot-dsh-plugin",
+   "author": "fluxvita",
+   "description": {
+    "en": "Connects DSH to the user's SaveSlot records over MCP (api.saveslot.ai) and adds three skills, for when to read and record, setting up a new kind of record, and a review built on the records.",
+    "zh": "通过 MCP（api.saveslot.ai）把 DSH 连到用户的 SaveSlot 记录，并带三个技能：何时读和记、开始记一类新东西、基于记录做回顾。"
+   },
+   "repository": {
+    "url": "https://github.com/fluxvita/saveslot-dsh-plugin"
+   },
+   "versions": [
+    {
+     "version": "0.5.0",
+     "publishTimestamp": 1797835776,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     },
+     "engines": {
+      "dsh": ">=0.2.0 <0.3.0"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "memory",
+    "sortKeys": {
+     "stars": 0,
+     "downloads": 436
+    }
+   }
+  },
+  {
    "name": "@fno2010/dsh-web-search-ext",
    "homepage": "https://github.com/fno2010/dsh-web-search-ext",
    "author": "fno2010",
@@ -14147,8 +14179,8 @@
    },
    "versions": [
     {
-     "version": "0.1.5",
-     "publishTimestamp": 1794992042,
+     "version": "0.2.1",
+     "publishTimestamp": 1797822279,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -14466,8 +14498,8 @@
    },
    "versions": [
     {
-     "version": "0.8.1",
-     "publishTimestamp": 1796078930,
+     "version": "0.9.0",
+     "publishTimestamp": 1797772747,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -14495,8 +14527,8 @@
    },
    "versions": [
     {
-     "version": "2.2.3",
-     "publishTimestamp": 1797086745,
+     "version": "2.2.4",
+     "publishTimestamp": 1797697313,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -14643,8 +14675,8 @@
    },
    "versions": [
     {
-     "version": "2.1.11",
-     "publishTimestamp": 1797640021,
+     "version": "2.2.0",
+     "publishTimestamp": 1797765541,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -15890,8 +15922,8 @@
    },
    "versions": [
     {
-     "version": "1.2.7",
-     "publishTimestamp": 1797555189,
+     "version": "1.2.8",
+     "publishTimestamp": 1797783564,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -16035,8 +16067,8 @@
    },
    "versions": [
     {
-     "version": "0.5.7",
-     "publishTimestamp": 1796659747,
+     "version": "0.6.0",
+     "publishTimestamp": 1797843644,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -16592,8 +16624,8 @@
    },
    "versions": [
     {
-     "version": "0.1.40",
-     "publishTimestamp": 1797478421,
+     "version": "0.1.41",
+     "publishTimestamp": 1797817303,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -16737,8 +16769,8 @@
    },
    "versions": [
     {
-     "version": "0.50.1",
-     "publishTimestamp": 1797521907,
+     "version": "0.51.1",
+     "publishTimestamp": 1797823077,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -17967,8 +17999,8 @@
    },
    "versions": [
     {
-     "version": "0.7.4",
-     "publishTimestamp": 1797743971,
+     "version": "0.7.5",
+     "publishTimestamp": 1797790599,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -19159,8 +19191,8 @@
    },
    "versions": [
     {
-     "version": "0.3.30",
-     "publishTimestamp": 1797567210,
+     "version": "0.3.31",
+     "publishTimestamp": 1797826609,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -21137,8 +21169,8 @@
    },
    "versions": [
     {
-     "version": "0.5.3",
-     "publishTimestamp": 1796888248,
+     "version": "0.5.4",
+     "publishTimestamp": 1797055291,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -21498,6 +21530,35 @@
     "sortKeys": {
      "stars": 1,
      "downloads": 3938
+    }
+   }
+  },
+  {
+   "name": "@jossionliu/workbench",
+   "homepage": "https://github.com/jossion/dsh-tiangong/tree/main/packages/workbench",
+   "author": "jossion",
+   "description": {
+    "en": "Requirement-to-delivery workbench: paste or upload a requirement, and a plan-dispatch-verify loop delivers it with child agents and test evidence.",
+    "zh": "需求驱动交付工作台：粘贴或上传需求后，规划-派发-验证闭环驱动子 agent 交付，并以测试证据判定完成。"
+   },
+   "repository": {
+    "url": "https://github.com/jossion/dsh-tiangong/tree/main/packages/workbench"
+   },
+   "versions": [
+    {
+     "version": "0.8.5",
+     "publishTimestamp": 1793922296,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "workflow",
+    "sortKeys": {
+     "stars": 1,
+     "downloads": 438
     }
    }
   },
@@ -21962,6 +22023,35 @@
     "sortKeys": {
      "stars": 2,
      "downloads": 3777
+    }
+   }
+  },
+  {
+   "name": "@keinbk/dsh-egressgate",
+   "homepage": "https://github.com/keinbk/egressgate/tree/main/plugins/dsh-egressgate",
+   "author": "keinbk",
+   "description": {
+    "en": "Connects DeepSeek Harness to a local EgressGate checkout over MCP and gives the agent five release-control tools: certify, gate, sign, seal and identity.",
+    "zh": "通过 MCP 将 DeepSeek Harness 连接到本地 EgressGate 检出目录，为智能体提供五个发布控制工具：certify、gate、sign、seal 和 identity。"
+   },
+   "repository": {
+    "url": "https://github.com/keinbk/egressgate/tree/main/plugins/dsh-egressgate"
+   },
+   "versions": [
+    {
+     "version": "0.2.0",
+     "publishTimestamp": 1797828192,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "tools",
+    "sortKeys": {
+     "stars": 0,
+     "downloads": 209
     }
    }
   },
@@ -22941,8 +23031,8 @@
    },
    "versions": [
     {
-     "version": "0.6.3",
-     "publishTimestamp": 1796886495,
+     "version": "0.6.5",
+     "publishTimestamp": 1797764942,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -25180,8 +25270,8 @@
    },
    "versions": [
     {
-     "version": "0.4.32",
-     "publishTimestamp": 1797649500,
+     "version": "0.4.33",
+     "publishTimestamp": 1797828203,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -25209,8 +25299,8 @@
    },
    "versions": [
     {
-     "version": "0.4.32",
-     "publishTimestamp": 1797649614,
+     "version": "0.4.33",
+     "publishTimestamp": 1797828114,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -25238,8 +25328,8 @@
    },
    "versions": [
     {
-     "version": "0.4.32",
-     "publishTimestamp": 1797648677,
+     "version": "0.4.33",
+     "publishTimestamp": 1797826115,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -25296,8 +25386,8 @@
    },
    "versions": [
     {
-     "version": "0.4.32",
-     "publishTimestamp": 1797649583,
+     "version": "0.4.33",
+     "publishTimestamp": 1797828174,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -25325,8 +25415,8 @@
    },
    "versions": [
     {
-     "version": "0.4.32",
-     "publishTimestamp": 1797649514,
+     "version": "0.4.33",
+     "publishTimestamp": 1797828104,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -27007,8 +27097,8 @@
    },
    "versions": [
     {
-     "version": "0.13.4",
-     "publishTimestamp": 1797749372,
+     "version": "0.14.0",
+     "publishTimestamp": 1797781326,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -29310,8 +29400,8 @@
    },
    "versions": [
     {
-     "version": "0.3.0",
-     "publishTimestamp": 1797176855,
+     "version": "0.4.0",
+     "publishTimestamp": 1797766490,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -29948,8 +30038,8 @@
    },
    "versions": [
     {
-     "version": "1.1.11",
-     "publishTimestamp": 1797495664,
+     "version": "1.1.12",
+     "publishTimestamp": 1797824229,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -30311,8 +30401,8 @@
    },
    "versions": [
     {
-     "version": "0.8.0",
-     "publishTimestamp": 1796726333,
+     "version": "0.9.2",
+     "publishTimestamp": 1797848625,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -30862,8 +30952,8 @@
    },
    "versions": [
     {
-     "version": "0.2.1-alpha.10",
-     "publishTimestamp": 1797736268,
+     "version": "0.2.1-alpha.11",
+     "publishTimestamp": 1797846024,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -30891,8 +30981,8 @@
    },
    "versions": [
     {
-     "version": "0.2.1-alpha.10",
-     "publishTimestamp": 1797736112,
+     "version": "0.2.1-alpha.11",
+     "publishTimestamp": 1797845867,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -32141,8 +32231,8 @@
    },
    "versions": [
     {
-     "version": "0.1.3",
-     "publishTimestamp": 1797661150,
+     "version": "0.1.5",
+     "publishTimestamp": 1797844740,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -33388,8 +33478,8 @@
    },
    "versions": [
     {
-     "version": "0.5.0",
-     "publishTimestamp": 1797570372,
+     "version": "0.6.1",
+     "publishTimestamp": 1797844804,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -33591,8 +33681,8 @@
    },
    "versions": [
     {
-     "version": "0.3.8",
-     "publishTimestamp": 1797449658,
+     "version": "0.3.9",
+     "publishTimestamp": 1797786715,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -34116,8 +34206,8 @@
    },
    "versions": [
     {
-     "version": "1.0.1",
-     "publishTimestamp": 1796296983,
+     "version": "2.0.0",
+     "publishTimestamp": 1797836117,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -35653,8 +35743,8 @@
    },
    "versions": [
     {
-     "version": "0.8.9",
-     "publishTimestamp": 1796683160,
+     "version": "0.8.12",
+     "publishTimestamp": 1797822828,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -36349,8 +36439,8 @@
    },
    "versions": [
     {
-     "version": "0.2.4",
-     "publishTimestamp": 1797543728,
+     "version": "0.3.0",
+     "publishTimestamp": 1797766342,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -36587,8 +36677,8 @@
    },
    "versions": [
     {
-     "version": "1.0.9",
-     "publishTimestamp": 1797237221,
+     "version": "1.1.3",
+     "publishTimestamp": 1797830528,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -37254,8 +37344,8 @@
    },
    "versions": [
     {
-     "version": "0.4.44",
-     "publishTimestamp": 1797440865,
+     "version": "0.4.45",
+     "publishTimestamp": 1797840063,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -37576,8 +37666,8 @@
    },
    "versions": [
     {
-     "version": "3.7.4",
-     "publishTimestamp": 1797237078,
+     "version": "3.7.5",
+     "publishTimestamp": 1797847553,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -37866,8 +37956,8 @@
    },
    "versions": [
     {
-     "version": "0.17.5",
-     "publishTimestamp": 1797717612,
+     "version": "0.17.6",
+     "publishTimestamp": 1797729497,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -37924,8 +38014,8 @@
    },
    "versions": [
     {
-     "version": "0.1.4",
-     "publishTimestamp": 1797658214,
+     "version": "0.2.0",
+     "publishTimestamp": 1797782275,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -38864,8 +38954,8 @@
    },
    "versions": [
     {
-     "version": "0.2.250",
-     "publishTimestamp": 1797758149,
+     "version": "0.2.253",
+     "publishTimestamp": 1797848313,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -39167,6 +39257,35 @@
     "sortKeys": {
      "stars": 0,
      "downloads": 1566
+    }
+   }
+  },
+  {
+   "name": "@quyue1541/dsh-task-pulse",
+   "homepage": "https://github.com/QuYue/dsh-task-pulse",
+   "author": "QuYue",
+   "description": {
+    "en": "Live multi-step task progress board for DSH, with a native composer card and /tp commands.",
+    "zh": "多步任务实时进度看板，带 DSH 输入框卡片和 /tp 命令。"
+   },
+   "repository": {
+    "url": "https://github.com/QuYue/dsh-task-pulse"
+   },
+   "versions": [
+    {
+     "version": "4.1.0",
+     "publishTimestamp": 1797843431,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "ui",
+    "sortKeys": {
+     "stars": 0,
+     "downloads": 329
     }
    }
   },
@@ -39821,8 +39940,8 @@
    },
    "versions": [
     {
-     "version": "1.7.0",
-     "publishTimestamp": 1797701846,
+     "version": "1.7.1",
+     "publishTimestamp": 1797830350,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -40048,8 +40167,8 @@
    "homepage": "https://github.com/rongyishuaige7/dsh-stats",
    "author": "rongyishuaige7",
    "description": {
-    "en": "Project-level usage hub for DSH: per-project token, time and cost, with half-hour swimlanes, 26-week activity heatmaps and provider balance alerts; unpriceable usage is flagged rather than estimated.",
-    "zh": "DSH 项目级全局用量中心：按项目统计 Token、工时与费用，支持半小时节奏泳道、26 周全局热力图与多 Provider 余额预警；无法确认计价的部分会标注而非估算。"
+    "en": "DSH Usage: tokens, development time and cost by project, day and month, with half-hour timelines, a 26-week heatmap, cache savings, peak-rate hours and account balances with low-balance alerts and days-left estimates; usage without a confirmed price is flagged, not estimated.",
+    "zh": "DSH Usage：按项目、日、月统计 Token、开发时间与费用，含半小时时间线、26 周热力图、缓存节省、高峰价时段，以及带余额提醒和可用天数估算的账户余额；无法确认价格的用量会标注而非估算。"
    },
    "repository": {
     "url": "https://github.com/rongyishuaige7/dsh-stats"
@@ -40233,8 +40352,8 @@
    },
    "versions": [
     {
-     "version": "0.1.2",
-     "publishTimestamp": 1793433363,
+     "version": "0.1.3",
+     "publishTimestamp": 1797838879,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -40262,8 +40381,8 @@
    },
    "versions": [
     {
-     "version": "0.3.4",
-     "publishTimestamp": 1793937623,
+     "version": "0.3.5",
+     "publishTimestamp": 1797838743,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -40291,8 +40410,8 @@
    },
    "versions": [
     {
-     "version": "0.5.0",
-     "publishTimestamp": 1793717869,
+     "version": "0.5.1",
+     "publishTimestamp": 1797838740,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -40755,8 +40874,8 @@
    },
    "versions": [
     {
-     "version": "0.1.4",
-     "publishTimestamp": 1797485872,
+     "version": "0.1.5",
+     "publishTimestamp": 1797826487,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -41103,8 +41222,8 @@
    },
    "versions": [
     {
-     "version": "0.3.5",
-     "publishTimestamp": 1797261384,
+     "version": "0.3.6",
+     "publishTimestamp": 1797782714,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -41736,16 +41855,16 @@
    "homepage": "https://github.com/sirnple/dsh-provider-hub/tree/main/plugin",
    "author": "sirnple",
    "description": {
-    "en": "Provider and account hub for DeepSeek Harness: several API-key accounts per provider with one-click switching and failover when a call dies on quota or credential errors, a per-account usage and quota panel in the conversation header, and built-in Grok Build device-code OAuth.",
-    "zh": "DeepSeek Harness 的提供商与账号中心：同一提供商保存多个 API Key 账号并一键切换，请求因额度或凭据失败时自动换号；会话头部按账号显示用量与配额进度条；内置 Grok Build 设备码 OAuth。"
+    "en": "Manage multiple model providers and accounts in DeepSeek Harness: keep several API keys with automatic failover, sign in with ChatGPT or Grok Build subscriptions, inspect per-account quotas, balances and daily usage, and tune automatic compaction thresholds.",
+    "zh": "统一管理多个模型提供商与账号：保存多把 API Key 并自动换号，支持 ChatGPT、Grok Build 订阅登录，分账号查看配额、余额和今日用量，并可调整自动压缩阈值。"
    },
    "repository": {
     "url": "https://github.com/sirnple/dsh-provider-hub/tree/main/plugin"
    },
    "versions": [
     {
-     "version": "0.2.0",
-     "publishTimestamp": 1797746926,
+     "version": "0.3.6",
+     "publishTimestamp": 1797793188,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -41889,8 +42008,8 @@
    },
    "versions": [
     {
-     "version": "0.3.17",
-     "publishTimestamp": 1797487634,
+     "version": "0.3.19",
+     "publishTimestamp": 1797827720,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -42440,8 +42559,8 @@
    },
    "versions": [
     {
-     "version": "1.4.1",
-     "publishTimestamp": 1797698393,
+     "version": "1.4.2",
+     "publishTimestamp": 1797779704,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -42469,8 +42588,8 @@
    },
    "versions": [
     {
-     "version": "2.0.2",
-     "publishTimestamp": 1797758352,
+     "version": "2.0.3",
+     "publishTimestamp": 1797847126,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -43197,8 +43316,8 @@
    },
    "versions": [
     {
-     "version": "0.4.196",
-     "publishTimestamp": 1797668856,
+     "version": "0.4.204",
+     "publishTimestamp": 1797843079,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -44009,8 +44128,8 @@
    },
    "versions": [
     {
-     "version": "0.1.3",
-     "publishTimestamp": 1797228920,
+     "version": "0.1.4",
+     "publishTimestamp": 1797825571,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -44328,8 +44447,8 @@
    },
    "versions": [
     {
-     "version": "0.4.2",
-     "publishTimestamp": 1797705160,
+     "version": "0.4.4",
+     "publishTimestamp": 1797782939,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -44647,11 +44766,14 @@
    },
    "versions": [
     {
-     "version": "0.1.2",
-     "publishTimestamp": 1793424094,
+     "version": "0.1.3",
+     "publishTimestamp": 1797816555,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
+     },
+     "engines": {
+      "dsh": ">=0.2.1-0 <1.0.0-0"
      }
     }
    ],
@@ -44676,11 +44798,14 @@
    },
    "versions": [
     {
-     "version": "0.2.1",
-     "publishTimestamp": 1795518392,
+     "version": "0.2.2",
+     "publishTimestamp": 1797816640,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
+     },
+     "engines": {
+      "dsh": ">=0.2.1-0 <1.0.0-0"
      }
     }
    ],
@@ -45355,8 +45480,8 @@
    },
    "versions": [
     {
-     "version": "0.7.0",
-     "publishTimestamp": 1797694000,
+     "version": "0.9.0",
+     "publishTimestamp": 1797759793,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -45822,8 +45947,8 @@
    },
    "versions": [
     {
-     "version": "0.9.1",
-     "publishTimestamp": 1796117684,
+     "version": "0.10.0",
+     "publishTimestamp": 1797846599,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -45938,8 +46063,8 @@
    },
    "versions": [
     {
-     "version": "3.6.6",
-     "publishTimestamp": 1797213660,
+     "version": "3.6.7",
+     "publishTimestamp": 1797822519,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -46231,8 +46356,8 @@
    },
    "versions": [
     {
-     "version": "0.8.31",
-     "publishTimestamp": 1797254500,
+     "version": "0.8.32",
+     "publishTimestamp": 1797842191,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -47957,8 +48082,8 @@
    },
    "versions": [
     {
-     "version": "0.4.0",
-     "publishTimestamp": 1797687725,
+     "version": "0.5.0",
+     "publishTimestamp": 1797781466,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -48981,8 +49106,8 @@
    },
    "versions": [
     {
-     "version": "0.7.10",
-     "publishTimestamp": 1797684408,
+     "version": "0.7.14",
+     "publishTimestamp": 1797782183,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -49300,8 +49425,8 @@
    },
    "versions": [
     {
-     "version": "0.7.0",
-     "publishTimestamp": 1797249722,
+     "version": "0.7.1",
+     "publishTimestamp": 1797834130,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -49503,8 +49628,8 @@
    },
    "versions": [
     {
-     "version": "1.22.4",
-     "publishTimestamp": 1797392089,
+     "version": "1.22.5",
+     "publishTimestamp": 1797828276,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -50672,8 +50797,8 @@
    },
    "versions": [
     {
-     "version": "3.0.2",
-     "publishTimestamp": 1796348448,
+     "version": "3.1.0",
+     "publishTimestamp": 1797843594,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -51867,8 +51992,8 @@
    },
    "versions": [
     {
-     "version": "1.0.6",
-     "publishTimestamp": 1797530739,
+     "version": "1.1.0",
+     "publishTimestamp": 1797821845,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -51925,8 +52050,8 @@
    },
    "versions": [
     {
-     "version": "3.9.1",
-     "publishTimestamp": 1797648967,
+     "version": "4.0.0",
+     "publishTimestamp": 1797768784,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -52804,8 +52929,8 @@
    },
    "versions": [
     {
-     "version": "0.9.1",
-     "publishTimestamp": 1797216387,
+     "version": "0.9.2",
+     "publishTimestamp": 1797824052,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -52891,8 +53016,8 @@
    },
    "versions": [
     {
-     "version": "1.15.9",
-     "publishTimestamp": 1797687541,
+     "version": "1.15.10",
+     "publishTimestamp": 1797830506,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -53477,8 +53602,8 @@
    },
    "versions": [
     {
-     "version": "0.3.2",
-     "publishTimestamp": 1796552596,
+     "version": "0.4.0",
+     "publishTimestamp": 1797824876,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -53506,8 +53631,8 @@
    },
    "versions": [
     {
-     "version": "0.5.2",
-     "publishTimestamp": 1796473905,
+     "version": "0.6.0",
+     "publishTimestamp": 1797823427,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -53535,8 +53660,8 @@
    },
    "versions": [
     {
-     "version": "0.7.5",
-     "publishTimestamp": 1796033162,
+     "version": "0.8.0",
+     "publishTimestamp": 1797824210,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -53593,8 +53718,8 @@
    },
    "versions": [
     {
-     "version": "0.4.1",
-     "publishTimestamp": 1795694794,
+     "version": "0.5.0",
+     "publishTimestamp": 1797822870,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -53738,8 +53863,8 @@
    },
    "versions": [
     {
-     "version": "0.42.2",
-     "publishTimestamp": 1797684539,
+     "version": "0.48.0",
+     "publishTimestamp": 1797768210,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -54260,8 +54385,8 @@
    },
    "versions": [
     {
-     "version": "2.4.1",
-     "publishTimestamp": 1797566158,
+     "version": "2.4.4",
+     "publishTimestamp": 1797845833,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -54321,8 +54446,8 @@
    },
    "versions": [
     {
-     "version": "2.0.4",
-     "publishTimestamp": 1795956723,
+     "version": "2.0.5",
+     "publishTimestamp": 1797768817,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -54733,8 +54858,8 @@
    },
    "versions": [
     {
-     "version": "1.15.6",
-     "publishTimestamp": 1797172492,
+     "version": "1.15.10",
+     "publishTimestamp": 1797771869,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -54942,8 +55067,8 @@
    },
    "versions": [
     {
-     "version": "0.2.16",
-     "publishTimestamp": 1797688555,
+     "version": "0.2.27",
+     "publishTimestamp": 1797787047,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -55525,8 +55650,8 @@
    },
    "versions": [
     {
-     "version": "0.6.2",
-     "publishTimestamp": 1795791957,
+     "version": "0.8.0",
+     "publishTimestamp": 1797304507,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -55670,8 +55795,8 @@
    },
    "versions": [
     {
-     "version": "0.8.0",
-     "publishTimestamp": 1797525840,
+     "version": "1.0.0",
+     "publishTimestamp": 1797781338,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -56198,8 +56323,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1797675045,
+     "version": "0.1.2",
+     "publishTimestamp": 1797760765,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -56928,8 +57053,8 @@
    },
    "versions": [
     {
-     "version": "2.10.1",
-     "publishTimestamp": 1797598789,
+     "version": "2.10.2",
+     "publishTimestamp": 1797817309,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -57558,16 +57683,16 @@
    "homepage": "https://github.com/LiuZhiDun/continue-learning",
    "author": "LiuZhiDun",
    "description": {
-    "en": "A learning layer that helps AI agents remember what was learned in conversation, turning it into FSRS-scheduled flashcards, source-backed reviews, and a local-first Markdown knowledge base.",
-    "zh": "给 AI Agent 加一个「记得住」的学习层，把对话里的理解变成 FSRS 间隔复习卡片、带来源与判据的回顾，并沉淀为本地优先的 Markdown 知识库。"
+    "en": "A local learning layer that turns your AI agent into a coach, it teaches and demonstrates in conversation, captures understanding as source-backed cards, guides recall, and distills it into portable Markdown pages with FSRS scheduling.",
+    "zh": "装在 AI Agent 里的本地学习层，Agent 当你的教练，在对话里教你、示范，把理解收成带来源的卡片，再带你回忆、指出差距；FSRS 安排复习，理解沉淀成可带走的 Markdown 知识页。"
    },
    "repository": {
     "url": "https://github.com/LiuZhiDun/continue-learning"
    },
    "versions": [
     {
-     "version": "0.5.9",
-     "publishTimestamp": 1797685088,
+     "version": "0.5.10",
+     "publishTimestamp": 1797784268,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -57711,8 +57836,8 @@
    },
    "versions": [
     {
-     "version": "2.1.0",
-     "publishTimestamp": 1797383739,
+     "version": "2.2.0",
+     "publishTimestamp": 1797795174,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -58468,8 +58593,8 @@
    },
    "versions": [
     {
-     "version": "0.11.6",
-     "publishTimestamp": 1797085268,
+     "version": "0.11.7",
+     "publishTimestamp": 1797744580,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -58964,8 +59089,8 @@
    },
    "versions": [
     {
-     "version": "0.6.11",
-     "publishTimestamp": 1797157700,
+     "version": "0.6.12",
+     "publishTimestamp": 1797845143,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -59341,8 +59466,8 @@
    },
    "versions": [
     {
-     "version": "0.6.1",
-     "publishTimestamp": 1797299269,
+     "version": "0.6.2",
+     "publishTimestamp": 1797781542,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -59547,8 +59672,8 @@
    },
    "versions": [
     {
-     "version": "1.6.1",
-     "publishTimestamp": 1797705138,
+     "version": "1.6.2",
+     "publishTimestamp": 1797775054,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -59576,8 +59701,8 @@
    },
    "versions": [
     {
-     "version": "1.1.1",
-     "publishTimestamp": 1797426153,
+     "version": "1.1.2",
+     "publishTimestamp": 1797816260,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -59866,8 +59991,8 @@
    },
    "versions": [
     {
-     "version": "0.4.6",
-     "publishTimestamp": 1797578925,
+     "version": "0.5.1",
+     "publishTimestamp": 1797847589,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -59924,8 +60049,8 @@
    },
    "versions": [
     {
-     "version": "0.1.8",
-     "publishTimestamp": 1797746833,
+     "version": "0.1.9",
+     "publishTimestamp": 1797819336,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -60855,8 +60980,8 @@
    },
    "versions": [
     {
-     "version": "4.0.0",
-     "publishTimestamp": 1797320040,
+     "version": "4.1.0",
+     "publishTimestamp": 1797766044,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -61116,8 +61241,8 @@
    },
    "versions": [
     {
-     "version": "0.2.6",
-     "publishTimestamp": 1795513398,
+     "version": "0.3.0",
+     "publishTimestamp": 1797786659,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -62598,8 +62723,8 @@
    },
    "versions": [
     {
-     "version": "1.4.2",
-     "publishTimestamp": 1797610838,
+     "version": "1.5.0",
+     "publishTimestamp": 1797843422,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -62714,8 +62839,8 @@
    },
    "versions": [
     {
-     "version": "0.6.184",
-     "publishTimestamp": 1797721276,
+     "version": "0.6.189",
+     "publishTimestamp": 1797828750,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -63036,8 +63161,8 @@
    },
    "versions": [
     {
-     "version": "0.3.5",
-     "publishTimestamp": 1797657900,
+     "version": "0.3.7",
+     "publishTimestamp": 1797838724,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -63155,8 +63280,8 @@
    },
    "versions": [
     {
-     "version": "0.2.125",
-     "publishTimestamp": 1797745018,
+     "version": "0.2.128",
+     "publishTimestamp": 1797839923,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -63483,8 +63608,8 @@
    },
    "versions": [
     {
-     "version": "0.8.9",
-     "publishTimestamp": 1797348302,
+     "version": "0.8.10",
+     "publishTimestamp": 1797824868,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -63866,8 +63991,8 @@
    },
    "versions": [
     {
-     "version": "1.34.1",
-     "publishTimestamp": 1797747048,
+     "version": "1.34.5",
+     "publishTimestamp": 1797787336,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -64130,8 +64255,8 @@
    },
    "versions": [
     {
-     "version": "1.2.7",
-     "publishTimestamp": 1797258949,
+     "version": "1.2.8",
+     "publishTimestamp": 1797787969,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -64452,8 +64577,8 @@
    },
    "versions": [
     {
-     "version": "0.1.11",
-     "publishTimestamp": 1797528330,
+     "version": "0.1.13",
+     "publishTimestamp": 1797804599,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -65821,8 +65946,8 @@
    },
    "versions": [
     {
-     "version": "1.4.0",
-     "publishTimestamp": 1797527451,
+     "version": "1.5.0",
+     "publishTimestamp": 1797759420,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -65995,8 +66120,8 @@
    },
    "versions": [
     {
-     "version": "0.3.32",
-     "publishTimestamp": 1797580788,
+     "version": "0.3.33",
+     "publishTimestamp": 1797769019,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -66926,8 +67051,8 @@
    },
    "versions": [
     {
-     "version": "0.4.8",
-     "publishTimestamp": 1797540625,
+     "version": "0.4.10",
+     "publishTimestamp": 1797795331,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -67425,8 +67550,8 @@
    },
    "versions": [
     {
-     "version": "0.1.9",
-     "publishTimestamp": 1797747565,
+     "version": "0.1.11",
+     "publishTimestamp": 1797838517,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -67486,8 +67611,8 @@
    },
    "versions": [
     {
-     "version": "1.1.16",
-     "publishTimestamp": 1797487373,
+     "version": "1.1.18",
+     "publishTimestamp": 1797827717,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -67602,8 +67727,8 @@
    },
    "versions": [
     {
-     "version": "0.3.3",
-     "publishTimestamp": 1797619256,
+     "version": "0.3.4",
+     "publishTimestamp": 1797847565,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -67660,8 +67785,8 @@
    },
    "versions": [
     {
-     "version": "2.5.20",
-     "publishTimestamp": 1797650305,
+     "version": "2.5.21",
+     "publishTimestamp": 1797774530,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -69911,8 +70036,8 @@
    },
    "versions": [
     {
-     "version": "0.26.0",
-     "publishTimestamp": 1797740780,
+     "version": "0.26.1",
+     "publishTimestamp": 1797773187,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -70201,8 +70326,8 @@
    },
    "versions": [
     {
-     "version": "0.7.0",
-     "publishTimestamp": 1797652593,
+     "version": "0.7.1",
+     "publishTimestamp": 1797811630,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -70642,14 +70767,11 @@
    },
    "versions": [
     {
-     "version": "0.16.4",
-     "publishTimestamp": 1797737484,
+     "version": "0.16.6",
+     "publishTimestamp": 1797831925,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
-     },
-     "engines": {
-      "dsh": ">=0.2.2-0 <0.4.0-0"
      }
     }
    ],
@@ -70674,8 +70796,8 @@
    },
    "versions": [
     {
-     "version": "0.2.1",
-     "publishTimestamp": 1797229124,
+     "version": "0.2.3",
+     "publishTimestamp": 1797773147,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -71608,8 +71730,8 @@
    },
    "versions": [
     {
-     "version": "1.2.16",
-     "publishTimestamp": 1797408079,
+     "version": "1.2.17",
+     "publishTimestamp": 1797820530,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -74175,8 +74297,8 @@
    },
    "versions": [
     {
-     "version": "0.10.0",
-     "publishTimestamp": 1797648791,
+     "version": "0.11.0",
+     "publishTimestamp": 1797834101,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -74262,8 +74384,8 @@
    },
    "versions": [
     {
-     "version": "0.4.2",
-     "publishTimestamp": 1797696932,
+     "version": "0.4.4",
+     "publishTimestamp": 1797815714,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -75935,8 +76057,8 @@
    },
    "versions": [
     {
-     "version": "2.16.19",
-     "publishTimestamp": 1797348721,
+     "version": "2.16.20",
+     "publishTimestamp": 1797783417,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -76651,6 +76773,34 @@
    }
   },
   {
+   "name": "dsh-breeder",
+   "homepage": "https://github.com/0disoft/dsh-breeder",
+   "author": "0disoft",
+   "description": {
+    "en": "Compare AI workflows on the same tasks and evaluate success rates, token usage, and execution time.",
+    "zh": "在相同任务上对比 AI 工作流，评估成功率、令牌用量和执行时间。"
+   },
+   "repository": {
+    "url": "https://github.com/0disoft/dsh-breeder"
+   },
+   "versions": [
+    {
+     "version": "3.17.2",
+     "publishTimestamp": 1797674609,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "workflow",
+    "sortKeys": {
+     "stars": 1
+    }
+   }
+  },
+  {
    "name": "dsh-brevity",
    "homepage": "https://github.com/xuanxiaoyu394955924/dsh-brevity",
    "author": "xuanxiaoyu394955924",
@@ -77046,8 +77196,8 @@
    },
    "versions": [
     {
-     "version": "1.33.4",
-     "publishTimestamp": 1797750789,
+     "version": "1.33.5",
+     "publishTimestamp": 1797769873,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -77278,8 +77428,8 @@
    },
    "versions": [
     {
-     "version": "0.9.1",
-     "publishTimestamp": 1797399685,
+     "version": "0.9.2",
+     "publishTimestamp": 1797828652,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -77423,8 +77573,8 @@
    },
    "versions": [
     {
-     "version": "1.0.1",
-     "publishTimestamp": 1796892457,
+     "version": "1.1.0",
+     "publishTimestamp": 1797822087,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -78035,8 +78185,8 @@
    },
    "versions": [
     {
-     "version": "2.4.2",
-     "publishTimestamp": 1797678087,
+     "version": "2.4.5",
+     "publishTimestamp": 1797814038,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -78850,8 +79000,8 @@
    },
    "versions": [
     {
-     "version": "0.2.0",
-     "publishTimestamp": 1797561330,
+     "version": "0.2.1",
+     "publishTimestamp": 1797842768,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -79146,8 +79296,8 @@
    },
    "versions": [
     {
-     "version": "0.8.0",
-     "publishTimestamp": 1797213126,
+     "version": "0.8.1",
+     "publishTimestamp": 1797837292,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -80428,8 +80578,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0-rc.101",
-     "publishTimestamp": 1797730265,
+     "version": "0.1.0-rc.104",
+     "publishTimestamp": 1797773309,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -81220,8 +81370,8 @@
    },
    "versions": [
     {
-     "version": "1.3.2",
-     "publishTimestamp": 1797416063,
+     "version": "1.3.3",
+     "publishTimestamp": 1797840201,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -81510,8 +81660,8 @@
    },
    "versions": [
     {
-     "version": "0.3.4",
-     "publishTimestamp": 1794659953,
+     "version": "0.3.7",
+     "publishTimestamp": 1797839189,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -81597,8 +81747,8 @@
    },
    "versions": [
     {
-     "version": "1.4.5",
-     "publishTimestamp": 1797748124,
+     "version": "1.4.7",
+     "publishTimestamp": 1797848836,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -81742,8 +81892,8 @@
    },
    "versions": [
     {
-     "version": "1.5.9",
-     "publishTimestamp": 1797698576,
+     "version": "1.5.10",
+     "publishTimestamp": 1797781370,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -82172,8 +82322,8 @@
    "homepage": "https://github.com/gluztm/dsh-chief",
    "author": "gluztm",
    "description": {
-    "en": "DSH Chief v3.3.0 for DeepSeek Harness adds dual-model autonomous review (daily chief + read-only reviewer), DSH 0.3.x Monitor/Teams read-only fusion, #14 subagent model allowlist routing, wish-box Tab completion, and simplified single-row UI.",
-    "zh": "DSH 参谋长 v3.3.0 升级日常参谋与只读复核双模型自主把关，融入 DSH 0.3.x 后台作业与官方编队只读协同，修复 #14 子代理模型白名单路由，新增许愿框 Tab 补全与精简清晰单行界面。"
+    "en": "DSH Chief v3.4.0 for DeepSeek Harness adds a Collaboration Waiting Center with 4-node delegation receipts (job/delivery/review/decision), multi-job aggregation, compaction-safe dedupe, exact-ID restart reconciliation, and controlled reminders.",
+    "zh": "DSH 参谋长 v3.4.0 新增协同页等待中心与四节点独立回执（作业/交付/复核/采纳），支持多并发作业聚合、长日志压缩防回退、重启精确 ID 自动对账与受控超时提醒。"
    },
    "repository": {
     "url": "https://github.com/gluztm/dsh-chief"
@@ -82412,8 +82562,8 @@
    },
    "versions": [
     {
-     "version": "0.30.0",
-     "publishTimestamp": 1797685448,
+     "version": "0.30.1",
+     "publishTimestamp": 1797821040,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -82563,8 +82713,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797691414,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838733,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -82714,8 +82864,8 @@
    },
    "versions": [
     {
-     "version": "0.2.10",
-     "publishTimestamp": 1797603433,
+     "version": "0.2.12",
+     "publishTimestamp": 1797838591,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -83013,8 +83163,8 @@
    },
    "versions": [
     {
-     "version": "0.13.0",
-     "publishTimestamp": 1797604654,
+     "version": "0.13.3",
+     "publishTimestamp": 1797835295,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -83124,16 +83274,16 @@
    "homepage": "https://github.com/JERRY-hub26/dsh-claude-pet",
    "author": "JERRY-hub26",
    "description": {
-    "en": "Liquid-glass desktop pet for DeepSeek Harness: three Claude forms (Q版 chibi / 青年版 youth / 成年版 adult), each with a full pose set (blink, magnifier, quill). Optional reasoning-effort-to-form mapping, touch-friendly graphical settings, and a 0–100 liquid-glass intensity slider for settings and chatter bubbles. Stays on your desktop after minimising; right-click menu has exactly two items: 碎碎念 muttering and 查看余额 balance check. No model, no API key, pure client-side.",
-    "zh": "给 DeepSeek Harness 的网页界面加一只液体玻璃质感的 Claude 桌宠：可自定义不同推理强度对应的人物形象（可选，默认关闭）——Q 版、青年版、成年版三种形象，每一只都有完整的三套动作（眨眼、举放大镜思考、握羽毛笔书写）。设置页和碎碎念气泡共用磨砂玻璃质感，0–100 强度滑杆可调；窗口最小化后留在桌面，右键只有碎碎念、查看余额两项；全图形化、触屏友好的设置，不需要模型，不需要 API Key，纯客户端。"
+    "en": "DeepSeek Harness desktop pet: Q chibi, youth and adult forms, each with blink, magnifier thinking and quill writing poses; stays on your desktop after minimizing. The settings page and chatter bubbles have adjustable glass texture (0-100; the sprites themselves are not glass); optional reasoning-effort-to-form mapping (off by default); right-click menu has muttering and balance check; fully graphical touch-friendly settings; no model or API key. Dragging has spring follow and release inertia.",
+    "zh": "DeepSeek Harness 桌宠：Q 版、青年版、成年版三种形象，每只都会眨眼、举放大镜思考、握羽毛笔书写；窗口最小化后仍留在桌面。设置页和碎碎念气泡带可调玻璃质感（0–100，0 关闭，形象本身不是玻璃）；可选按推理强度切换形象（默认关闭）；右键只有碎碎念、查看余额；全图形化、触屏友好设置；不需要模型或 API Key。拖动带弹簧跟随和松手惯性。"
    },
    "repository": {
     "url": "https://github.com/JERRY-hub26/dsh-claude-pet"
    },
    "versions": [
     {
-     "version": "0.5.1",
-     "publishTimestamp": 1797731419,
+     "version": "0.5.8",
+     "publishTimestamp": 1797825860,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -83254,8 +83404,8 @@
    },
    "versions": [
     {
-     "version": "0.5.3",
-     "publishTimestamp": 1796711855,
+     "version": "0.6.0",
+     "publishTimestamp": 1797798848,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -83312,8 +83462,8 @@
    },
    "versions": [
     {
-     "version": "0.23.4",
-     "publishTimestamp": 1797432951,
+     "version": "0.23.5",
+     "publishTimestamp": 1797783821,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -83399,8 +83549,8 @@
    },
    "versions": [
     {
-     "version": "0.4.1",
-     "publishTimestamp": 1794912852,
+     "version": "0.5.0",
+     "publishTimestamp": 1797843503,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -83515,8 +83665,8 @@
    },
    "versions": [
     {
-     "version": "0.6.8",
-     "publishTimestamp": 1797216006,
+     "version": "0.6.9",
+     "publishTimestamp": 1797820328,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -85537,8 +85687,8 @@
    },
    "versions": [
     {
-     "version": "1.4.24",
-     "publishTimestamp": 1797588907,
+     "version": "1.4.25",
+     "publishTimestamp": 1797836724,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -85891,8 +86041,8 @@
    },
    "versions": [
     {
-     "version": "0.2.14",
-     "publishTimestamp": 1797753400,
+     "version": "0.2.19",
+     "publishTimestamp": 1797838971,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -86413,8 +86563,8 @@
    },
    "versions": [
     {
-     "version": "3.5.1",
-     "publishTimestamp": 1797710352,
+     "version": "3.6.0",
+     "publishTimestamp": 1797790151,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -87141,8 +87291,8 @@
    },
    "versions": [
     {
-     "version": "0.23.1",
-     "publishTimestamp": 1797694002,
+     "version": "0.23.2",
+     "publishTimestamp": 1797779887,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -87971,8 +88121,8 @@
    },
    "versions": [
     {
-     "version": "1.3.1",
-     "publishTimestamp": 1797560427,
+     "version": "1.3.2",
+     "publishTimestamp": 1797846300,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -88261,8 +88411,8 @@
    },
    "versions": [
     {
-     "version": "0.1.9",
-     "publishTimestamp": 1797096680,
+     "version": "0.1.11",
+     "publishTimestamp": 1797822558,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -88409,8 +88559,8 @@
    },
    "versions": [
     {
-     "version": "1.0.2",
-     "publishTimestamp": 1797677444,
+     "version": "2.0.0",
+     "publishTimestamp": 1797828436,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -88496,8 +88646,8 @@
    },
    "versions": [
     {
-     "version": "0.7.0",
-     "publishTimestamp": 1797663700,
+     "version": "0.8.0",
+     "publishTimestamp": 1797675708,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -89198,8 +89348,8 @@
    },
    "versions": [
     {
-     "version": "1.45.0",
-     "publishTimestamp": 1797622279,
+     "version": "1.49.0",
+     "publishTimestamp": 1797848356,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -89256,8 +89406,8 @@
    },
    "versions": [
     {
-     "version": "0.35.10",
-     "publishTimestamp": 1797744928,
+     "version": "0.35.11",
+     "publishTimestamp": 1797832052,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -89393,8 +89543,8 @@
    "homepage": "https://github.com/Pudge1996/dsh-composer-stretch",
    "author": "Pudge1996",
    "description": {
-    "en": "Expand button for the DSH Web UI composer — appears at 3+ lines, stretches to near-fullscreen height, auto-collapses on send, and inserts a newline on Enter or Shift+Enter in expanded mode while Cmd/Ctrl+Enter sends.",
-    "zh": "输入框全屏扩展按钮——内容达 3 行以上时出现，点击扩展至全屏高度，发送后自动折叠；扩展模式下 Enter 与 Shift+Enter 换行，Cmd/Ctrl+Enter 发送。"
+    "en": "Expand button for the DSH Web UI composer — appears at 3+ lines, expands to a viewport-aware height capped at 70vh / 720px, auto-collapses on send, and inserts a newline on Enter or Shift+Enter in expanded mode while Cmd/Ctrl+Enter sends. For DSH 0.3.x.",
+    "zh": "输入框扩展按钮——内容达 3 行以上时出现，点击扩展至随视口自适应、最高 70vh / 720px 的高度，发送后自动折叠；扩展模式下 Enter 与 Shift+Enter 换行，Cmd/Ctrl+Enter 发送。适用于 DSH 0.3.x。"
    },
    "repository": {
     "url": "https://github.com/Pudge1996/dsh-composer-stretch"
@@ -89871,8 +90021,8 @@
    },
    "versions": [
     {
-     "version": "0.2.2",
-     "publishTimestamp": 1797139862,
+     "version": "0.2.4",
+     "publishTimestamp": 1797779982,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -90190,8 +90340,8 @@
    },
    "versions": [
     {
-     "version": "1.14.9",
-     "publishTimestamp": 1797310691,
+     "version": "1.14.10",
+     "publishTimestamp": 1797762641,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -90657,8 +90807,8 @@
    },
    "versions": [
     {
-     "version": "4.19.24",
-     "publishTimestamp": 1797730577,
+     "version": "4.19.25",
+     "publishTimestamp": 1797775946,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -90715,8 +90865,8 @@
    },
    "versions": [
     {
-     "version": "5.41.2",
-     "publishTimestamp": 1797731737,
+     "version": "5.42.0",
+     "publishTimestamp": 1797782603,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -90918,8 +91068,8 @@
    },
    "versions": [
     {
-     "version": "0.8.8",
-     "publishTimestamp": 1797703938,
+     "version": "0.8.9",
+     "publishTimestamp": 1797762833,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -91037,8 +91187,8 @@
    },
    "versions": [
     {
-     "version": "0.13.0",
-     "publishTimestamp": 1797668303,
+     "version": "0.14.0",
+     "publishTimestamp": 1797770102,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -91243,8 +91393,8 @@
    },
    "versions": [
     {
-     "version": "0.26.1",
-     "publishTimestamp": 1797503839,
+     "version": "0.27.2",
+     "publishTimestamp": 1797840731,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -91591,8 +91741,8 @@
    },
    "versions": [
     {
-     "version": "0.3.4",
-     "publishTimestamp": 1797095667,
+     "version": "0.4.0",
+     "publishTimestamp": 1797846218,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -91652,8 +91802,8 @@
    },
    "versions": [
     {
-     "version": "1.0.2",
-     "publishTimestamp": 1796244847,
+     "version": "1.0.3",
+     "publishTimestamp": 1796933818,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -91884,8 +92034,8 @@
    },
    "versions": [
     {
-     "version": "0.8.3",
-     "publishTimestamp": 1797173525,
+     "version": "0.8.4",
+     "publishTimestamp": 1797779989,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -92937,8 +93087,8 @@
    },
    "versions": [
     {
-     "version": "0.3.3",
-     "publishTimestamp": 1795143552,
+     "version": "0.5.0",
+     "publishTimestamp": 1797837542,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -93259,8 +93409,8 @@
    },
    "versions": [
     {
-     "version": "0.5.5",
-     "publishTimestamp": 1796623174,
+     "version": "0.5.6",
+     "publishTimestamp": 1797836972,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -93404,8 +93554,8 @@
    },
    "versions": [
     {
-     "version": "1.2.0",
-     "publishTimestamp": 1796482990,
+     "version": "1.2.1",
+     "publishTimestamp": 1797846019,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -94428,8 +94578,8 @@
    },
    "versions": [
     {
-     "version": "1.0.2",
-     "publishTimestamp": 1797530671,
+     "version": "1.0.3",
+     "publishTimestamp": 1797835540,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -95359,8 +95509,8 @@
    },
    "versions": [
     {
-     "version": "1.2.1",
-     "publishTimestamp": 1797392925,
+     "version": "1.3.1",
+     "publishTimestamp": 1797838985,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -95945,8 +96095,8 @@
    },
    "versions": [
     {
-     "version": "1.4.0",
-     "publishTimestamp": 1796869278,
+     "version": "1.4.1",
+     "publishTimestamp": 1797842118,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -96383,8 +96533,8 @@
    },
    "versions": [
     {
-     "version": "0.2.5",
-     "publishTimestamp": 1797215994,
+     "version": "0.2.6",
+     "publishTimestamp": 1797848096,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -97145,8 +97295,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0-alpha.8",
-     "publishTimestamp": 1797556537,
+     "version": "0.1.0-beta.2",
+     "publishTimestamp": 1797775333,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -97699,8 +97849,8 @@
    },
    "versions": [
     {
-     "version": "1.1.3",
-     "publishTimestamp": 1794790851,
+     "version": "1.1.4",
+     "publishTimestamp": 1797848858,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -99512,8 +99662,8 @@
    },
    "versions": [
     {
-     "version": "3.1.2",
-     "publishTimestamp": 1797522169,
+     "version": "3.1.3",
+     "publishTimestamp": 1797777716,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -99718,8 +99868,8 @@
    },
    "versions": [
     {
-     "version": "0.2.0",
-     "publishTimestamp": 1797296975,
+     "version": "0.2.1",
+     "publishTimestamp": 1797776874,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -101296,11 +101446,14 @@
    },
    "versions": [
     {
-     "version": "1.1.8",
-     "publishTimestamp": 1796741115,
+     "version": "1.2.1",
+     "publishTimestamp": 1797839623,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
+     },
+     "engines": {
+      "dsh": ">=0.2.0-0 <0.4.0-0"
      }
     }
    ],
@@ -101940,8 +102093,8 @@
    },
    "versions": [
     {
-     "version": "1.3.4",
-     "publishTimestamp": 1795690188,
+     "version": "1.3.6",
+     "publishTimestamp": 1797774372,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -102114,8 +102267,8 @@
    },
    "versions": [
     {
-     "version": "0.3.6",
-     "publishTimestamp": 1797603564,
+     "version": "0.3.8",
+     "publishTimestamp": 1797838594,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -102204,8 +102357,8 @@
    },
    "versions": [
     {
-     "version": "0.1.1",
-     "publishTimestamp": 1797563263,
+     "version": "0.1.2",
+     "publishTimestamp": 1797834478,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -102291,8 +102444,8 @@
    },
    "versions": [
     {
-     "version": "1.6.1",
-     "publishTimestamp": 1797173563,
+     "version": "1.6.3",
+     "publishTimestamp": 1797779940,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -104075,8 +104228,8 @@
    },
    "versions": [
     {
-     "version": "0.5.4",
-     "publishTimestamp": 1797310868,
+     "version": "0.6.0",
+     "publishTimestamp": 1797786104,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -104104,8 +104257,8 @@
    },
    "versions": [
     {
-     "version": "0.4.2",
-     "publishTimestamp": 1797255490,
+     "version": "0.5.0",
+     "publishTimestamp": 1797766331,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -104632,8 +104785,8 @@
    },
    "versions": [
     {
-     "version": "0.2.31",
-     "publishTimestamp": 1797571406,
+     "version": "0.2.32",
+     "publishTimestamp": 1797761659,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -104835,8 +104988,8 @@
    },
    "versions": [
     {
-     "version": "0.5.2",
-     "publishTimestamp": 1797706205,
+     "version": "0.5.3",
+     "publishTimestamp": 1797775349,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -105038,8 +105191,8 @@
    },
    "versions": [
     {
-     "version": "0.14.0",
-     "publishTimestamp": 1797669264,
+     "version": "0.16.0",
+     "publishTimestamp": 1797834162,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -105099,8 +105252,8 @@
    },
    "versions": [
     {
-     "version": "0.1.2",
-     "publishTimestamp": 1797569388,
+     "version": "0.1.3",
+     "publishTimestamp": 1797786949,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -105653,8 +105806,8 @@
    },
    "versions": [
     {
-     "version": "0.9.13",
-     "publishTimestamp": 1797217096,
+     "version": "0.9.14",
+     "publishTimestamp": 1797768686,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -106062,8 +106215,8 @@
    },
    "versions": [
     {
-     "version": "0.9.16",
-     "publishTimestamp": 1797587375,
+     "version": "0.9.17",
+     "publishTimestamp": 1797784315,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -106210,8 +106363,8 @@
    },
    "versions": [
     {
-     "version": "0.4.3",
-     "publishTimestamp": 1797662148,
+     "version": "0.4.4",
+     "publishTimestamp": 1797821907,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -106239,8 +106392,8 @@
    },
    "versions": [
     {
-     "version": "1.4.4",
-     "publishTimestamp": 1797286107,
+     "version": "1.4.5",
+     "publishTimestamp": 1797822812,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -107464,8 +107617,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797558451,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838605,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -108546,8 +108699,8 @@
    },
    "versions": [
     {
-     "version": "0.6.1",
-     "publishTimestamp": 1797749844,
+     "version": "0.6.3",
+     "publishTimestamp": 1797819360,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -109834,8 +109987,8 @@
    },
    "versions": [
     {
-     "version": "1.2.2",
-     "publishTimestamp": 1795265427,
+     "version": "1.3.0",
+     "publishTimestamp": 1797760552,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -110446,8 +110599,8 @@
    },
    "versions": [
     {
-     "version": "0.3.8",
-     "publishTimestamp": 1797695353,
+     "version": "0.3.9",
+     "publishTimestamp": 1797766863,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -111730,8 +111883,8 @@
    },
    "versions": [
     {
-     "version": "1.1.2",
-     "publishTimestamp": 1797426239,
+     "version": "1.1.3",
+     "publishTimestamp": 1797816360,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -111907,8 +112060,8 @@
    },
    "versions": [
     {
-     "version": "1.0.0",
-     "publishTimestamp": 1797213818,
+     "version": "1.0.2",
+     "publishTimestamp": 1797845305,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -112044,16 +112197,16 @@
    "homepage": "https://github.com/zaki-zeyi/dsh-follow",
    "author": "zaki-zeyi",
    "description": {
-    "en": "【AI Agent–Powered Web-wide News Tracking Platform / Industry Research Workbench】 Define a topic in one sentence and track updates across the web every day. Control your agent and receive automatic updates through WeChat and Feishu. Organize findings in a structured intelligence library and build a reusable collection of research outputs and high-quality prompts over time.  ——— (Track updates on listed companies, job postings, releases of popular games, short dramas and anime, industry news, the latest AI model releases, and trending search terms. Every topic is customizable.) ——【Keywords — AI-Powered Research and Industry Analysis | Daily Web-wide Tracking | Latest Updates | News | Feishu and WeChat Notifications | Centralized Research Library | Audio Transcript Library】.",
-    "zh": "【基于AI Agent的全网资讯追踪平台/调研行研工作台】：一句话设定主题，每日追踪全网动态。微信飞书操控Agent和自动推送，结构化聚合信息情报库。长期沉淀调研产物，长期沉淀标准好prompt！  ———（如：追踪股票公司信息、找工作岗位发布、热门游戏短剧动漫发布、行业资讯、最新AI模型发布、热词搜索趋势、行业资讯等。一切皆可自定义） ——【关键词：AI调研行研｜每日全网关注追踪｜最新资讯｜新闻动态｜飞书微信推送｜沉淀聚合总库｜录音转录聚合总库】"
+    "en": "【Web-wide News Tracking Platform / Industry Research Workbench】 (Most downloaded among news tracking and industry research plugins) — Define a topic in one sentence and track updates across the web every day. Control your agent and receive automatic updates through WeChat and Feishu. Organize findings in a structured intelligence library and build a reusable collection of research outputs and high-quality prompts over time.  ——— (Track updates on listed companies, job postings, releases of popular games, short dramas and anime, the latest AI model releases, trending search terms, industry news, and more. Every topic is customizable.)【Keywords — AI-Powered Research and Industry Analysis | Daily Web-wide Tracking | Latest Updates | News | Feishu and WeChat Notifications | Centralized Research Library | Audio Transcript Library】.",
+    "zh": "【全网资讯追踪平台/调研行研工作台】（资讯行研类插件下载量第一）：一句话设定主题，每日追踪全网动态。微信飞书操控Agent和自动推送，结构化聚合信息情报库。长期沉淀调研产物，长期沉淀标准好prompt！  ———（如：追踪股票公司信息、找工作岗位发布、热门游戏短剧动漫发布、最新AI模型发布、热词搜索趋势、行业资讯等。一切皆可自定义）【关键词：AI调研行研｜每日全网关注追踪｜最新资讯｜新闻动态｜飞书微信推送｜沉淀聚合总库｜录音转录聚合总库】。"
    },
    "repository": {
     "url": "https://github.com/zaki-zeyi/dsh-follow"
    },
    "versions": [
     {
-     "version": "0.13.183",
-     "publishTimestamp": 1797752997,
+     "version": "0.13.195",
+     "publishTimestamp": 1797840742,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -112168,8 +112321,8 @@
    },
    "versions": [
     {
-     "version": "0.7.19",
-     "publishTimestamp": 1797294022,
+     "version": "0.7.20",
+     "publishTimestamp": 1797828121,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -112838,8 +112991,8 @@
    },
    "versions": [
     {
-     "version": "1.3.5",
-     "publishTimestamp": 1797685177,
+     "version": "1.3.7",
+     "publishTimestamp": 1797758845,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -113331,8 +113484,8 @@
    },
    "versions": [
     {
-     "version": "0.3.5",
-     "publishTimestamp": 1797348286,
+     "version": "0.3.6",
+     "publishTimestamp": 1797824788,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -113674,8 +113827,8 @@
    "homepage": "https://github.com/Hope2023Dcr/dsh-gallery",
    "author": "Hope2023Dcr",
    "description": {
-    "en": "Output gallery in the DSH sidebar, built to fix DSH reporting produced files only after a task ends: it watches your on-disk output folders and shows files as they appear, so you can verify and intervene mid-task instead of after. Auto-refreshing image thumbnails with zoom and pan, documents, code, data, archives and links that open in DSH native preview, per-conversation filtering, and multi-folder support for sessions whose cwd is outside the default output folder. Zero dependencies.",
-    "zh": "把 DSH 右侧栏变成产出目录的实时画廊，专门解决 DSH「只在任务结束时才列出产出文件、过程不可见」的问题：直接盯磁盘产出目录，文件一生成就能看到，方便在任务进行中校验与纠正。图片缩略图自动刷新、支持缩放拖动；文档、代码、数据、压缩包与链接点击即调用 DSH 原生侧栏预览；支持按「本对话产出」筛选；支持多扫描目录，兼容工作目录不在默认产出目录下的会话。零依赖。"
+    "en": "Sidebar gallery of the files a session produces: images, documents, spreadsheets, CAD drawings and audio/video appear as they are written to disk and open in a preview panel, and you can mark a region on an image or capture a frame from a video to send back to the agent. Zero dependencies.",
+    "zh": "在 DSH 右侧栏以画廊形式呈现会话产出的文件：图片、文档、表格、CAD 图纸与音视频写入磁盘即出现并可打开预览；可在图上框选一块区域、或从视频截一帧，连同说明回传给 Agent。零依赖。"
    },
    "repository": {
     "url": "https://github.com/Hope2023Dcr/dsh-gallery"
@@ -114265,8 +114418,8 @@
    },
    "versions": [
     {
-     "version": "0.5.19",
-     "publishTimestamp": 1797355230,
+     "version": "0.5.20",
+     "publishTimestamp": 1797784627,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -114793,8 +114946,8 @@
    },
    "versions": [
     {
-     "version": "0.1.3",
-     "publishTimestamp": 1797539960,
+     "version": "0.1.5",
+     "publishTimestamp": 1797773799,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -114822,8 +114975,8 @@
    },
    "versions": [
     {
-     "version": "0.4.0",
-     "publishTimestamp": 1796916345,
+     "version": "0.5.0",
+     "publishTimestamp": 1797832600,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -115144,8 +115297,8 @@
    },
    "versions": [
     {
-     "version": "0.1.26",
-     "publishTimestamp": 1797414112,
+     "version": "0.1.27",
+     "publishTimestamp": 1797818361,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -115492,8 +115645,8 @@
    },
    "versions": [
     {
-     "version": "1.6.11",
-     "publishTimestamp": 1795851124,
+     "version": "1.6.14",
+     "publishTimestamp": 1797835158,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -115698,8 +115851,8 @@
    },
    "versions": [
     {
-     "version": "0.2.2",
-     "publishTimestamp": 1797639793,
+     "version": "0.2.3",
+     "publishTimestamp": 1797773361,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -116716,8 +116869,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797557667,
+     "version": "0.1.10",
+     "publishTimestamp": 1797838618,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -116951,8 +117104,8 @@
    },
    "versions": [
     {
-     "version": "0.6.7",
-     "publishTimestamp": 1797622960,
+     "version": "0.6.8",
+     "publishTimestamp": 1797794484,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -117154,8 +117307,8 @@
    },
    "versions": [
     {
-     "version": "2.33.0",
-     "publishTimestamp": 1797321670,
+     "version": "2.34.0",
+     "publishTimestamp": 1797841656,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -117360,8 +117513,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797691579,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838840,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -117482,8 +117635,8 @@
    },
    "versions": [
     {
-     "version": "0.2.18",
-     "publishTimestamp": 1797389128,
+     "version": "0.2.19",
+     "publishTimestamp": 1797828660,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -117946,8 +118099,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797558420,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838662,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -118097,8 +118250,8 @@
    },
    "versions": [
     {
-     "version": "1.3.1",
-     "publishTimestamp": 1797370367,
+     "version": "1.6.0",
+     "publishTimestamp": 1797826296,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -118416,8 +118569,8 @@
    },
    "versions": [
     {
-     "version": "0.3.5",
-     "publishTimestamp": 1796639698,
+     "version": "0.3.7-rc.14",
+     "publishTimestamp": 1797821230,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -118686,8 +118839,8 @@
    },
    "versions": [
     {
-     "version": "1.3.236",
-     "publishTimestamp": 1796548283,
+     "version": "1.3.239",
+     "publishTimestamp": 1797845055,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -118744,8 +118897,8 @@
    },
    "versions": [
     {
-     "version": "2.2.2",
-     "publishTimestamp": 1797651320,
+     "version": "2.2.3",
+     "publishTimestamp": 1797815670,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -119182,8 +119335,8 @@
    },
    "versions": [
     {
-     "version": "0.9.6",
-     "publishTimestamp": 1797323502,
+     "version": "0.10.1",
+     "publishTimestamp": 1797824316,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -119533,8 +119686,8 @@
    },
    "versions": [
     {
-     "version": "0.80.13",
-     "publishTimestamp": 1797300123,
+     "version": "0.80.14",
+     "publishTimestamp": 1797823853,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -121088,8 +121241,8 @@
    },
    "versions": [
     {
-     "version": "0.3.0",
-     "publishTimestamp": 1797573026,
+     "version": "0.6.1",
+     "publishTimestamp": 1797848286,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -122321,8 +122474,8 @@
    },
    "versions": [
     {
-     "version": "0.1.13",
-     "publishTimestamp": 1797606011,
+     "version": "0.1.14",
+     "publishTimestamp": 1797765557,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -122962,8 +123115,8 @@
    },
    "versions": [
     {
-     "version": "1.17.0",
-     "publishTimestamp": 1797732747,
+     "version": "1.18.3",
+     "publishTimestamp": 1797838132,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -123110,8 +123263,8 @@
    },
    "versions": [
     {
-     "version": "0.6.7",
-     "publishTimestamp": 1797503928,
+     "version": "0.6.8",
+     "publishTimestamp": 1797821498,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -123867,8 +124020,8 @@
    },
    "versions": [
     {
-     "version": "0.13.0",
-     "publishTimestamp": 1797233860,
+     "version": "0.14.0",
+     "publishTimestamp": 1797827549,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -124271,16 +124424,16 @@
    "homepage": "https://github.com/intelfabs/dsh-image-text-select",
    "author": "intelfabs",
    "description": {
-    "en": "Adds local OCR to the stock DSH right-sidebar image viewer so recognized text becomes natively selectable and copyable while the original image controls, gestures, and context menu stay in place. English and Simplified Chinese models are bundled offline; German, French, Spanish, Italian, Portuguese, Japanese, Korean, Russian, Dutch, and Vietnamese Tesseract packs can be downloaded on demand in Settings → OCR Languages, SHA-256 verified, and then used offline. Note: registers HTTP routes without DSH route admission.",
-    "zh": "为 DSH 自带的右侧栏图片查看器加入本地 OCR：识别出的文字可直接划选和复制，原有的图片操作、手势和右键菜单保持不变。内置可离线使用的英语和简体中文模型；德语、法语、西班牙语、意大利语、葡萄牙语、日语、韩语、俄语、荷兰语和越南语 Tesseract 语言包可在「设置 → OCR 语言包」中按需下载，经 SHA-256 校验后即可离线使用。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
+    "en": "Adds local OCR to the stock DSH right-sidebar image viewer so recognized text becomes natively selectable and copyable while the original image controls, gestures, and context menu stay in place. English and Simplified Chinese models are bundled offline; German, French, Spanish, Italian, Portuguese, Japanese, Korean, Russian, Dutch, and Vietnamese Tesseract packs can be downloaded on demand in Settings → OCR Languages, SHA-256 verified, and then used offline.",
+    "zh": "为 DSH 自带的右侧栏图片查看器加入本地 OCR：识别出的文字可直接划选和复制，原有的图片操作、手势和右键菜单保持不变。内置可离线使用的英语和简体中文模型；德语、法语、西班牙语、意大利语、葡萄牙语、日语、韩语、俄语、荷兰语和越南语 Tesseract 语言包可在「设置 → OCR 语言包」中按需下载，经 SHA-256 校验后即可离线使用。"
    },
    "repository": {
     "url": "https://github.com/intelfabs/dsh-image-text-select"
    },
    "versions": [
     {
-     "version": "0.4.2",
-     "publishTimestamp": 1797735003,
+     "version": "0.5.0",
+     "publishTimestamp": 1797770745,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -124369,8 +124522,8 @@
    },
    "versions": [
     {
-     "version": "1.1.5",
-     "publishTimestamp": 1797593962,
+     "version": "1.1.6",
+     "publishTimestamp": 1797767955,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -125367,8 +125520,8 @@
    },
    "versions": [
     {
-     "version": "0.3.51",
-     "publishTimestamp": 1797694183,
+     "version": "0.3.54",
+     "publishTimestamp": 1797837409,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -126481,8 +126634,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797691567,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838705,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -126722,8 +126875,8 @@
    },
    "versions": [
     {
-     "version": "1.4.0",
-     "publishTimestamp": 1797570582,
+     "version": "1.5.0",
+     "publishTimestamp": 1797780722,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -127476,8 +127629,8 @@
    },
    "versions": [
     {
-     "version": "1.5.0",
-     "publishTimestamp": 1797220891,
+     "version": "1.6.0",
+     "publishTimestamp": 1797769033,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -127851,16 +128004,16 @@
    "homepage": "https://github.com/babycannotsay/dsh-json-tree-preview",
    "author": "babycannotsay",
    "description": {
-    "en": "Tree view for JSON files in the right-sidebar file preview: per-node expand and collapse, stepping through search matches, copying a path or a value, and virtual scrolling for large files.",
-    "zh": "右侧栏文件预览里的 JSON 树视图：逐节点展开折叠、逐个跳转搜索命中、复制路径或值，超大文件用虚拟滚动保持流畅。"
+    "en": "Right-sidebar JSON and JSONL tree viewer with per-node expand and collapse, search and filtering, table view, JSONPath queries, key-info summaries, git-style JSON diff, JSON Schema validation, JSON/CSV/YAML export, path and value copy, and virtual scrolling for large files.",
+    "zh": "右侧栏文件预览里的 JSON/JSONL 树视图：逐节点展开折叠、搜索过滤与匹配跳转、表格视图、JSONPath 查询、关键信息摘要、git 风格 JSON 对比、JSON Schema 校验、JSON/CSV/YAML 导出、复制路径或值，超大文件用虚拟滚动保持流畅。"
    },
    "repository": {
     "url": "https://github.com/babycannotsay/dsh-json-tree-preview"
    },
    "versions": [
     {
-     "version": "1.6.3",
-     "publishTimestamp": 1797694172,
+     "version": "1.6.7",
+     "publishTimestamp": 1797782063,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -128120,8 +128273,8 @@
    },
    "versions": [
     {
-     "version": "1.43.0",
-     "publishTimestamp": 1797303668,
+     "version": "1.44.0",
+     "publishTimestamp": 1797824902,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -128474,8 +128627,8 @@
    },
    "versions": [
     {
-     "version": "0.1.11",
-     "publishTimestamp": 1797603535,
+     "version": "0.1.13",
+     "publishTimestamp": 1797838687,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -129179,8 +129332,8 @@
    },
    "versions": [
     {
-     "version": "2026.11.29",
-     "publishTimestamp": 1795541174,
+     "version": "2026.12.17",
+     "publishTimestamp": 1797710425,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -130050,16 +130203,16 @@
    "homepage": "https://github.com/xiaolai181/dsh_laivox_tts",
    "author": "xiaolai181",
    "description": {
-    "en": "Turns TXT and EPUB novels into narrated or multi-voice audiobooks with Edge TTS, reads chat replies aloud, and gives the agent tools to add, import and queue books.",
-    "zh": "把 TXT / EPUB 小说做成单人朗读或多角色有声书（Edge TTS），朗读对话里的回答，并为 AI 提供建书、导入和排队制作的工具。"
+    "en": "Multi-voice audio drama studio for DSH: import TXT/EPUB/PDF/MD/DOCX with AI casting, cloud scripting & line-by-line refinement. Mix engines per book—built-in Edge TTS, LaiVox expressive voices, and 7+ third-party/local TTS (Xiaomi MiMo, Breeze Blue, DashScope, SiliconFlow, MiniMax, ElevenLabs, Fish Audio), plus stems export, chat read-aloud & AI queueing tools.",
+    "zh": "多角色有声剧配音工作台：导入 TXT/EPUB/PDF/MD/DOCX，支持 AI 编剧、云端精编与编导台逐句精修；单书多引擎混配，内置 Edge 开箱即用，支持 LaiVox 拟人配音与小米 MiMo、Breeze Blue、百炼、硅基流动、MiniMax、ElevenLabs、Fish Audio 等 7+ 第三方及本地 TTS，含分轨导出、对话朗读与 AI 排队建书。"
    },
    "repository": {
     "url": "https://github.com/xiaolai181/dsh_laivox_tts"
    },
    "versions": [
     {
-     "version": "0.9.1",
-     "publishTimestamp": 1797757701,
+     "version": "0.9.6",
+     "publishTimestamp": 1797799234,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -132492,8 +132645,8 @@
    },
    "versions": [
     {
-     "version": "1.8.1",
-     "publishTimestamp": 1794498254,
+     "version": "1.10.0",
+     "publishTimestamp": 1795696587,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -132666,8 +132819,8 @@
    },
    "versions": [
     {
-     "version": "0.2.2",
-     "publishTimestamp": 1797722507,
+     "version": "0.2.3",
+     "publishTimestamp": 1797773984,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -133043,8 +133196,8 @@
    },
    "versions": [
     {
-     "version": "1.1.0",
-     "publishTimestamp": 1797664028,
+     "version": "1.1.1",
+     "publishTimestamp": 1797665411,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -133601,8 +133754,8 @@
    "homepage": "https://github.com/Raysnows/dsh-live-compact-x",
    "author": "Raysnows",
    "description": {
-    "en": "A compaction scheduler for DeepSeek Harness: it trims the tail of a conversation before the official compaction threshold, and every cut must clear a net-gain gate and a payback-turn gate, so the whole-conversation official summary is pushed back to a configurable line. Knives are classified as small, merge, or big, and a per-session panel breaks the savings down by knife kind or by time, with average saving per cut, our share of all cuts, and the busiest stretch.",
-    "zh": "DeepSeek Harness 的压缩调度：在官方压缩阈值之前先切会话尾巴，每一刀都要过「净收益 + 回本轮数」两道门槛，把官方整段摘要推迟到一条可配置的启用线。刀法分为小刀、中刀、大刀，会话里的面板可以按类型或按时间看压缩构成，并给出平均每刀省了多少、我方占了多少刀、哪一段切得最密。"
+    "en": "Context compression for DeepSeek Harness: compresses older conversation history into a summary card while keeping recent turns and the cached prefix intact; choose the current model or a local summarizer. Includes a context and cache-usage view, per-session and all-sessions savings, searchable and recallable compressed history, a bilingual panel, and a language toggle that affects only this plugin.",
+    "zh": "DeepSeek Harness 的上下文压缩：把较早的对话收成一张摘要卡，同时保留最近几轮和已缓存的前缀；可选当前模型或本地摘要。提供上下文与缓存占用视图、单会话和全部会话统计、可检索找回的压缩历史、中英文面板，以及只切换本插件文字的语言开关。"
    },
    "repository": {
     "url": "https://github.com/Raysnows/dsh-live-compact-x"
@@ -133618,7 +133771,7 @@
     }
    ],
    "metadata": {
-    "category": "usage",
+    "category": "session",
     "sortKeys": {
      "stars": 11,
      "downloads": 8230
@@ -134131,8 +134284,8 @@
    },
    "versions": [
     {
-     "version": "1.4.1",
-     "publishTimestamp": 1797323701,
+     "version": "1.5.1",
+     "publishTimestamp": 1797839913,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -134305,8 +134458,8 @@
    },
    "versions": [
     {
-     "version": "0.3.1",
-     "publishTimestamp": 1795460190,
+     "version": "0.4.0",
+     "publishTimestamp": 1797780696,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -134572,8 +134725,8 @@
    },
    "versions": [
     {
-     "version": "0.1.22",
-     "publishTimestamp": 1797687084,
+     "version": "0.2.0",
+     "publishTimestamp": 1797845740,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -135190,8 +135343,8 @@
    },
    "versions": [
     {
-     "version": "0.9.3",
-     "publishTimestamp": 1797491422,
+     "version": "0.9.4",
+     "publishTimestamp": 1797834052,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -135219,8 +135372,8 @@
    },
    "versions": [
     {
-     "version": "1.4.10",
-     "publishTimestamp": 1797217272,
+     "version": "1.4.11",
+     "publishTimestamp": 1797768700,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -136324,8 +136477,8 @@
    },
    "versions": [
     {
-     "version": "0.78.0",
-     "publishTimestamp": 1797700631,
+     "version": "0.79.1",
+     "publishTimestamp": 1797779062,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -137064,8 +137217,8 @@
    },
    "versions": [
     {
-     "version": "0.1.2",
-     "publishTimestamp": 1797575166,
+     "version": "0.4.1",
+     "publishTimestamp": 1797840591,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -138065,8 +138218,8 @@
    },
    "versions": [
     {
-     "version": "0.6.6",
-     "publishTimestamp": 1797425106,
+     "version": "0.6.7",
+     "publishTimestamp": 1797778006,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -138123,8 +138276,8 @@
    },
    "versions": [
     {
-     "version": "1.6.2",
-     "publishTimestamp": 1797473948,
+     "version": "1.6.3",
+     "publishTimestamp": 1797788472,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -138300,8 +138453,8 @@
    },
    "versions": [
     {
-     "version": "0.2.131",
-     "publishTimestamp": 1797477782,
+     "version": "0.2.132",
+     "publishTimestamp": 1797821795,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -138715,8 +138868,8 @@
    },
    "versions": [
     {
-     "version": "0.3.96",
-     "publishTimestamp": 1797609258,
+     "version": "0.3.97",
+     "publishTimestamp": 1797764557,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -138860,8 +139013,8 @@
    },
    "versions": [
     {
-     "version": "0.3.3",
-     "publishTimestamp": 1797359080,
+     "version": "0.3.4",
+     "publishTimestamp": 1797776355,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -139826,8 +139979,8 @@
    },
    "versions": [
     {
-     "version": "0.2.7",
-     "publishTimestamp": 1797569352,
+     "version": "0.3.0",
+     "publishTimestamp": 1797786786,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -140061,8 +140214,8 @@
    },
    "versions": [
     {
-     "version": "1.0.5",
-     "publishTimestamp": 1797520111,
+     "version": "1.0.6",
+     "publishTimestamp": 1797811058,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -140180,8 +140333,8 @@
    },
    "versions": [
     {
-     "version": "1.5.2",
-     "publishTimestamp": 1797172160,
+     "version": "2.0.1",
+     "publishTimestamp": 1797778299,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -140444,14 +140597,11 @@
    },
    "versions": [
     {
-     "version": "0.7.13",
-     "publishTimestamp": 1797263304,
+     "version": "0.8.2",
+     "publishTimestamp": 1797824573,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
-     },
-     "engines": {
-      "dsh": ">=0.1.0"
      }
     }
    ],
@@ -140537,8 +140687,8 @@
    },
    "versions": [
     {
-     "version": "0.15.0",
-     "publishTimestamp": 1792374935,
+     "version": "0.15.2",
+     "publishTimestamp": 1797822729,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -140798,8 +140948,8 @@
    },
    "versions": [
     {
-     "version": "0.3.2",
-     "publishTimestamp": 1797475560,
+     "version": "0.4.0",
+     "publishTimestamp": 1797762767,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -141492,8 +141642,8 @@
    },
    "versions": [
     {
-     "version": "1.6.0",
-     "publishTimestamp": 1797584383,
+     "version": "1.6.1",
+     "publishTimestamp": 1797760823,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -142136,8 +142286,8 @@
    },
    "versions": [
     {
-     "version": "1.7.8",
-     "publishTimestamp": 1797594007,
+     "version": "1.7.10",
+     "publishTimestamp": 1797844722,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -142400,8 +142550,8 @@
    },
    "versions": [
     {
-     "version": "4.6.83",
-     "publishTimestamp": 1797640195,
+     "version": "4.6.84",
+     "publishTimestamp": 1797810639,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -143473,6 +143623,34 @@
    }
   },
   {
+   "name": "dsh-mistcedar",
+   "homepage": "https://github.com/DamonYanglong/mistcedar/tree/main/plugins/dsh",
+   "author": "DamonYanglong",
+   "description": {
+    "en": "MistCedar remembers preferences across chats and lets you browse a local Markdown library shared with MCP clients.",
+    "zh": "雾杉在对话中整理和召回偏好，可与 MCP 客户端共用本地 Markdown 记忆库，并在设置中查看原文。"
+   },
+   "repository": {
+    "url": "https://github.com/DamonYanglong/mistcedar/tree/main/plugins/dsh"
+   },
+   "versions": [
+    {
+     "version": "1.0.3",
+     "publishTimestamp": 1797766202,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "memory",
+    "sortKeys": {
+     "stars": 0
+    }
+   }
+  },
+  {
    "name": "dsh-mistral-spend",
    "homepage": "https://github.com/Switcha57/dsh-mistral-spend",
    "author": "Switcha57",
@@ -143697,8 +143875,8 @@
    },
    "versions": [
     {
-     "version": "0.5.2",
-     "publishTimestamp": 1797572095,
+     "version": "0.5.3",
+     "publishTimestamp": 1797839832,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -143726,8 +143904,8 @@
    },
    "versions": [
     {
-     "version": "1.2.2",
-     "publishTimestamp": 1797572052,
+     "version": "1.2.3",
+     "publishTimestamp": 1797839988,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -144074,8 +144252,8 @@
    },
    "versions": [
     {
-     "version": "0.5.208",
-     "publishTimestamp": 1797753254,
+     "version": "0.5.209",
+     "publishTimestamp": 1797762892,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -144425,8 +144603,8 @@
    },
    "versions": [
     {
-     "version": "0.1.13",
-     "publishTimestamp": 1797525265,
+     "version": "0.1.15",
+     "publishTimestamp": 1797792558,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -144953,8 +145131,8 @@
    },
    "versions": [
     {
-     "version": "0.8.0",
-     "publishTimestamp": 1797246749,
+     "version": "0.8.1",
+     "publishTimestamp": 1797768867,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -145069,8 +145247,8 @@
    },
    "versions": [
     {
-     "version": "1.0.32",
-     "publishTimestamp": 1797407270,
+     "version": "1.0.33",
+     "publishTimestamp": 1797820219,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -145264,8 +145442,8 @@
    "homepage": "https://github.com/zeusxx/dsh-model-highlight",
    "author": "zeusxx",
    "description": {
-    "en": "Show model logos, highlight changes from a saved model or provider, and switch back from the model menu.",
-    "zh": "在模型按钮显示厂商图标，切换到其他模型或渠道时用品牌色提醒，可从菜单一键切回日常选择。"
+    "en": "Show brand logos as model icons in the model picker, flag changes from your usual model or provider, and switch back without losing your draft.",
+    "zh": "模型高亮在模型按钮上显示厂商图标，选用其他模型或渠道时变色提醒，发送前可从模型切换菜单一键切回日常模型并保留草稿。"
    },
    "repository": {
     "url": "https://github.com/zeusxx/dsh-model-highlight"
@@ -147723,8 +147901,8 @@
    },
    "versions": [
     {
-     "version": "0.5.2",
-     "publishTimestamp": 1797680564,
+     "version": "0.5.3",
+     "publishTimestamp": 1797818751,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -148535,8 +148713,8 @@
    },
    "versions": [
     {
-     "version": "0.7.1",
-     "publishTimestamp": 1797140003,
+     "version": "0.7.2",
+     "publishTimestamp": 1797777176,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -148796,8 +148974,8 @@
    },
    "versions": [
     {
-     "version": "2.0.0",
-     "publishTimestamp": 1797598539,
+     "version": "3.0.0",
+     "publishTimestamp": 1797843288,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -148875,16 +149053,16 @@
    "homepage": "https://github.com/miaoyuanxyz/dsh-myxyz",
    "author": "miaoyuanxyz",
    "description": {
-    "en": "Global rules with bundled defaults, a persona, experience log and eight skills for each workspace, Bing plus Baidu multi-engine search, Windows desktop tools and a one-click local vision installer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-    "zh": "自带默认规则的全局记忆，每个工作区独立的人格、经验库与八个技能，Bing 与百度多引擎搜索，Windows 桌面工具与一键本地视觉安装。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+    "en": "Global rules with bundled defaults, a persona, an experience log and nine bundled skills for each workspace, multi-source search (five keyless AI sources plus Bing/Baidu and npm/GitHub vertical search), Windows desktop tools and a one-click local vision installer. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+    "zh": "自带默认规则的全局记忆，每个工作区独立的人格与经验库、九个内置技能，多源搜索（五个免 key AI 源 + Bing/百度 + npm/GitHub 垂直检索），Windows 桌面工具与一键本地视觉安装。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
    },
    "repository": {
     "url": "https://github.com/miaoyuanxyz/dsh-myxyz"
    },
    "versions": [
     {
-     "version": "0.2.2",
-     "publishTimestamp": 1797249763,
+     "version": "0.3.0",
+     "publishTimestamp": 1797763081,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -149223,16 +149401,16 @@
    "homepage": "https://github.com/xiaobaga281/dsh-native-uia",
    "author": "xiaobaga281",
    "description": {
-    "en": "Windows UI Automation computer-use for DeepSeek Harness. It reads native control trees, acts in the background, verifies batches, and replays successful runs as recipes.",
-    "zh": "给 DeepSeek Harness 的 Windows 原生 UI Automation 电脑操控。读取控件树、后台投递动作、逐步校验，并把成功批次存为可回放配方。"
+    "en": "Windows computer-use enhancements built on the official CUA kernel: parallel virtual pointers, parallel text entry across applications, window and screen capture, OCR and labeling, condition waits, popups, and local app notes and recipes.",
+    "zh": "以官方 CUA 为内核的 Windows 通用操控增强：多路虚拟鼠标、跨应用并行填字、窗口与整屏截图、OCR 与标注、等待定位、独立弹窗，以及本地应用笔记与配方。"
    },
    "repository": {
     "url": "https://github.com/xiaobaga281/dsh-native-uia"
    },
    "versions": [
     {
-     "version": "0.10.7",
-     "publishTimestamp": 1797492538,
+     "version": "0.10.8",
+     "publishTimestamp": 1797781411,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -149405,8 +149583,8 @@
    },
    "versions": [
     {
-     "version": "0.31.1",
-     "publishTimestamp": 1797685638,
+     "version": "0.32.1",
+     "publishTimestamp": 1797777465,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -149553,8 +149731,8 @@
    },
    "versions": [
     {
-     "version": "0.5.2",
-     "publishTimestamp": 1794581055,
+     "version": "0.7.0",
+     "publishTimestamp": 1797787192,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -149817,11 +149995,14 @@
    },
    "versions": [
     {
-     "version": "0.1.1",
-     "publishTimestamp": 1797497278,
+     "version": "0.1.2",
+     "publishTimestamp": 1797814285,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
+     },
+     "engines": {
+      "dsh": ">=0.2.3"
      }
     }
    ],
@@ -150020,8 +150201,8 @@
    },
    "versions": [
     {
-     "version": "1.6.1",
-     "publishTimestamp": 1797745641,
+     "version": "1.6.2",
+     "publishTimestamp": 1797835802,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -150513,8 +150694,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797385382,
+     "version": "0.1.7",
+     "publishTimestamp": 1797820732,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -151705,8 +151886,8 @@
    },
    "versions": [
     {
-     "version": "1.10.3",
-     "publishTimestamp": 1797139840,
+     "version": "1.10.4",
+     "publishTimestamp": 1797779911,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -152401,8 +152582,8 @@
    },
    "versions": [
     {
-     "version": "1.15.12",
-     "publishTimestamp": 1797591689,
+     "version": "1.15.15",
+     "publishTimestamp": 1797845953,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -152900,8 +153081,8 @@
    },
    "versions": [
     {
-     "version": "0.8.2",
-     "publishTimestamp": 1797755535,
+     "version": "0.8.4",
+     "publishTimestamp": 1797838479,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -153077,8 +153258,8 @@
    },
    "versions": [
     {
-     "version": "0.10.4",
-     "publishTimestamp": 1797736412,
+     "version": "0.11.0",
+     "publishTimestamp": 1797814090,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -153631,8 +153812,8 @@
    },
    "versions": [
     {
-     "version": "3.7.0",
-     "publishTimestamp": 1797709016,
+     "version": "3.8.1",
+     "publishTimestamp": 1797842567,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -153863,8 +154044,8 @@
    },
    "versions": [
     {
-     "version": "1.0.9",
-     "publishTimestamp": 1796022242,
+     "version": "1.0.11",
+     "publishTimestamp": 1797828073,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -154623,8 +154804,8 @@
    },
    "versions": [
     {
-     "version": "0.13.0",
-     "publishTimestamp": 1796802712,
+     "version": "0.13.1",
+     "publishTimestamp": 1797816677,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -154826,8 +155007,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797250022,
+     "version": "0.1.8",
+     "publishTimestamp": 1797825636,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -155351,8 +155532,8 @@
    },
    "versions": [
     {
-     "version": "0.7.4",
-     "publishTimestamp": 1797651726,
+     "version": "0.7.5",
+     "publishTimestamp": 1797782690,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -155857,6 +156038,35 @@
     "sortKeys": {
      "stars": 0,
      "downloads": 1165
+    }
+   }
+  },
+  {
+   "name": "dsh-opendesign-runway",
+   "homepage": "https://github.com/saltfish060/dsh-opendesign-runway",
+   "author": "saltfish060",
+   "description": {
+    "en": "OpenDesign (AMR) quota in a composer pill and a settings page: the Design Plan 5-hour and 7-day windows with remaining percentage, exact credits, reset countdown and a rate outlook for both cycles, plus wallet balance, today token total, plan period end and the last call with its model and time. The settings page carries a call history of up to 20 entries, five per page. Settings choose what the pill shows - one window or both, ring, dot or nothing, with both off hiding the pill - and how often to refresh, from 1 to 10 minutes. Each panel field - plan tier, wallet, credits, reset countdown, rate outlook - can be hidden on its own, and the period end can show remaining days, a date, or nothing. Reads the vendor console over a local controlKey or a browser session collected in a temporary Chrome window after you sign in.",
+    "zh": "输入框旁胶囊加设置页显示 OpenDesign（AMR）额度：Design Plan 的 5 小时与 7 天窗口剩余百分比、精确数额、重置倒计时和速率推算，另有钱包余额、今日 token、套餐周期结束日，以及上次调用的模型和时间。设置页提供最多 20 条调用记录，每页 5 条。设置页可选胶囊显示哪个窗口、要不要显示圆环或圆点（两者都关时胶囊隐藏），并可选 1 到 10 分钟的刷新间隔。面板里套餐档位、钱包余额、Credits、重置倒计时、用量预测都能单独隐藏，周期结束日可选显示剩余天数、显示日期或隐藏。读数走本机 controlKey，或在你登录后从临时 Chrome 窗口取浏览器会话。"
+   },
+   "repository": {
+    "url": "https://github.com/saltfish060/dsh-opendesign-runway"
+   },
+   "versions": [
+    {
+     "version": "1.1.0",
+     "publishTimestamp": 1797830889,
+     "source": {
+      "type": "npm",
+      "registry": "https://registry.npmmirror.com"
+     }
+    }
+   ],
+   "metadata": {
+    "category": "usage",
+    "sortKeys": {
+     "stars": 2,
+     "downloads": 1559
     }
    }
   },
@@ -156658,8 +156868,8 @@
    },
    "versions": [
     {
-     "version": "1.2.0",
-     "publishTimestamp": 1795251000,
+     "version": "1.3.0",
+     "publishTimestamp": 1797846846,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -157186,8 +157396,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797557556,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838698,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -157239,16 +157449,16 @@
    "homepage": "https://github.com/mymofo/dsh-page-reload",
    "author": "mymofo",
    "description": {
-    "en": "Reloads the DSH interface and connection state from the session header, without restarting the desktop app; tooltip follows the app language.",
-    "zh": "在会话标题栏一键重载 DSH 界面与连接状态，不必重启桌面应用；悬停提示跟随应用语言。"
+    "en": "Adds a refresh button to the session header that reloads the current UI and reconnects to the Host, fetching front-end state such as sessions, workspaces and settings again. It does not restart the Host or reload host-side plugins; unsent input and unpersisted attachments may be lost.",
+    "zh": "在会话标题栏图标组里加一个「↻ 刷新」按钮：重新加载当前界面并重新连接 Host，重新拉取会话列表、工作区与设置等前端状态。不会重启 Host，也不会重新加载 Host 侧插件；未提交的输入或未持久化的附件可能丢失。"
    },
    "repository": {
     "url": "https://github.com/mymofo/dsh-page-reload"
    },
    "versions": [
     {
-     "version": "1.0.5",
-     "publishTimestamp": 1797256810,
+     "version": "1.0.6",
+     "publishTimestamp": 1797771829,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -157546,8 +157756,8 @@
    },
    "versions": [
     {
-     "version": "1.15.1",
-     "publishTimestamp": 1797337297,
+     "version": "1.16.1",
+     "publishTimestamp": 1797842012,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -158756,8 +158966,8 @@
    },
    "versions": [
     {
-     "version": "0.1.5",
-     "publishTimestamp": 1797557567,
+     "version": "0.1.7",
+     "publishTimestamp": 1797838711,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -159081,8 +159291,8 @@
    },
    "versions": [
     {
-     "version": "2.1.1",
-     "publishTimestamp": 1797676354,
+     "version": "2.2.0",
+     "publishTimestamp": 1797775883,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -159634,8 +159844,8 @@
    },
    "versions": [
     {
-     "version": "10.8.0",
-     "publishTimestamp": 1797655477,
+     "version": "10.9.0",
+     "publishTimestamp": 1797776334,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -161067,8 +161277,8 @@
    },
    "versions": [
     {
-     "version": "0.6.4",
-     "publishTimestamp": 1791877226,
+     "version": "0.6.5",
+     "publishTimestamp": 1797833593,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -162712,8 +162922,8 @@
    },
    "versions": [
     {
-     "version": "0.7.11",
-     "publishTimestamp": 1797348373,
+     "version": "0.7.12",
+     "publishTimestamp": 1797824858,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -163174,16 +163384,16 @@
    "homepage": "https://github.com/ayu-node/dsh-plugin-antigravity-acp",
    "author": "ayu-node",
    "description": {
-    "en": "Connects Google Antigravity models to DeepSeek Harness via official agy acp: GUI multi-account management with instant switching and one-click CLI install, native model/thinking-level selector with image input, status bar token/cache metrics and usage pill, warm session reuse with cross-restart session/resume, and 5 built-in agy-fast batch tools.",
-    "zh": "通过官方 agy acp 协议将 Google Antigravity 模型原生接入 DeepSeek Harness：提供图形化多账号秒切管理与官方 CLI 一键安装，支持模型/思考强度选择与多模态看图、状态栏原生 Token/缓存统计与底部用量胶囊、热会话复用与重启后 session/resume 恢复，并内置 5 个 agy-fast 批量加速工具。"
+    "en": "Lightweight Google Antigravity integration for DeepSeek Harness via the official Antigravity CLI (ACP), with zero runtime npm dependencies. Features one-click CLI installation, graphical multi-account management with optional rate-limit failover, model and thinking-level selection, image input, quota monitoring, token and cache metrics, context optimization, session reuse and recovery across restarts, and five built-in agy-fast batch tools.",
+    "zh": "通过官方 Antigravity CLI（ACP）将 Google Antigravity 模型原生接入 DeepSeek Harness。轻量化设计，零运行时 npm 依赖，支持图形化一键安装 CLI、多账号管理与可选限流自动切换、模型及思考强度选择、多模态图片输入、云端额度查询、Token 用量与缓存统计。提供上下文精简、多会话复用与重启恢复，并内置 5 个 agy-fast 批量工具。"
    },
    "repository": {
     "url": "https://github.com/ayu-node/dsh-plugin-antigravity-acp"
    },
    "versions": [
     {
-     "version": "0.8.2",
-     "publishTimestamp": 1796803002,
+     "version": "0.9.3",
+     "publishTimestamp": 1797765067,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -163501,8 +163711,8 @@
    },
    "versions": [
     {
-     "version": "1.4.2",
-     "publishTimestamp": 1797492868,
+     "version": "1.5.0",
+     "publishTimestamp": 1797778290,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -164844,8 +165054,8 @@
    },
    "versions": [
     {
-     "version": "0.2.7",
-     "publishTimestamp": 1797344542,
+     "version": "0.3.5",
+     "publishTimestamp": 1797841315,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -166979,8 +167189,8 @@
    },
    "versions": [
     {
-     "version": "0.4.0",
-     "publishTimestamp": 1797505873,
+     "version": "0.4.1",
+     "publishTimestamp": 1797765590,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -167536,8 +167746,8 @@
    },
    "versions": [
     {
-     "version": "0.8.8",
-     "publishTimestamp": 1797171880,
+     "version": "0.9.0",
+     "publishTimestamp": 1797825996,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -167742,8 +167952,8 @@
    },
    "versions": [
     {
-     "version": "0.2.1",
-     "publishTimestamp": 1794109506,
+     "version": "0.3.2",
+     "publishTimestamp": 1797807410,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -168728,8 +168938,8 @@
    },
    "versions": [
     {
-     "version": "0.13.0",
-     "publishTimestamp": 1797164835,
+     "version": "0.13.1",
+     "publishTimestamp": 1797772951,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -169451,8 +169661,8 @@
    "homepage": "https://github.com/7bder/dsh-plugin-orchd",
    "author": "7bder",
    "description": {
-    "en": "Read-only orchd panel for the DSH right sidebar: task board, ideas board, dependency graph, review timeline and an install entry for the project of the current session.",
-    "zh": "把 orchd 项目状态带进 DSH 右侧栏的只读面板：任务看板、想法看板、依赖图、审查时间线与接入入口，只跟当前会话的项目。"
+    "en": "Keep the current orchd project in view beside your DSH chat: a read-only task board, dependency graph, ideas and review timeline that follow the session. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+    "zh": "在 DSH 右侧栏查看当前 orchd 项目：任务看板、依赖图、想法与审查时间线，只读、自动跟随会话。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
    },
    "repository": {
     "url": "https://github.com/7bder/dsh-plugin-orchd"
@@ -169951,8 +170161,8 @@
    },
    "versions": [
     {
-     "version": "0.3.2",
-     "publishTimestamp": 1797092961,
+     "version": "0.3.3",
+     "publishTimestamp": 1797785414,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -173423,8 +173633,8 @@
    },
    "versions": [
     {
-     "version": "0.12.12",
-     "publishTimestamp": 1797603762,
+     "version": "0.12.16",
+     "publishTimestamp": 1797776216,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -174157,8 +174367,8 @@
    },
    "versions": [
     {
-     "version": "1.5.15",
-     "publishTimestamp": 1795936834,
+     "version": "1.5.16",
+     "publishTimestamp": 1797763592,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -174389,8 +174599,8 @@
    },
    "versions": [
     {
-     "version": "0.39.2",
-     "publishTimestamp": 1797696630,
+     "version": "0.40.0",
+     "publishTimestamp": 1797788912,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -174833,8 +175043,8 @@
    },
    "versions": [
     {
-     "version": "2.0.3",
-     "publishTimestamp": 1797684196,
+     "version": "2.0.4",
+     "publishTimestamp": 1797827291,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -175318,8 +175528,8 @@
    "homepage": "https://github.com/Gaudi-XIX/dsh-pocket-glide",
    "author": "Gaudi-XIX",
    "description": {
-    "en": "Turn DSH's phone side into one thumb-reachable column: the host renders pages for narrow screens, zero build, no front-end framework, no desktop pixels streamed. The order is responsiveness > honest state > familiarity > brand > looks. A WeChat push opens the workspace with the conversation on top; sends appear optimistically, streaming never steals your scroll, approvals and queued prompts happen on the phone, plus new sessions, model switching, image and file uploads, and sub-agent rows. The DS Bot team is a tap away with member DMs, group chat and tool-approval cards. Pair over LAN by QR, or go out through a Cloudflare quick tunnel; after a restart the next push carries the new address. A shell byte budget is asserted in tests.",
-    "zh": "把 DSH 的手机面做成拇指够得着的一列：宿主按窄屏直接产页面，零构建、零前端框架，不搬桌面像素。排序是响应速度 > 状态诚实 > 熟悉感 > 品牌感 > 美观。微信提醒点开进工作区，会话就在最上面；发送乐观上屏，流式不拽滚动，权限审批与排队在手机上完成；新建会话、换模型、传图片文件、看子代理都有。主页右下角可进 DS Bot 团队——成员私聊、群聊、工具审批卡。局域网扫码直连，或走出站 Cloudflare 临时隧道，换址后由下一条推送带回新地址。壳字节预算写进测试。"
+    "en": "DSH phone remote: the host renders narrow-screen pages directly, no desktop pixels streamed. A WeChat push opens the workspace with the session on top; sends appear optimistically, streaming never steals your scroll, approvals and queued prompts happen on the phone, plus model switching, image uploads and DS Bot team management. A pure web link needs no install; pair over LAN by QR or through an outbound tunnel. Zero build; a shell byte budget is asserted in tests. Note: registers HTTP routes without DSH route admission.",
+    "zh": "DSH 的手机接入插件：宿主按窄屏直接产页面，不搬桌面像素。微信提醒点开进工作区，会话就在最上面；发送乐观上屏、流式不拽滚动、审批与排队都在手机上完成，换模型、传图片、管 DS Bot 团队也都有。纯 Web 链接免安装，局域网扫码或出站隧道直连；零构建，壳字节预算写进测试。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
    },
    "repository": {
     "url": "https://github.com/Gaudi-XIX/dsh-pocket-glide"
@@ -176449,8 +176659,8 @@
    },
    "versions": [
     {
-     "version": "7.3.0",
-     "publishTimestamp": 1797562128,
+     "version": "7.4.0",
+     "publishTimestamp": 1797766884,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -176565,8 +176775,8 @@
    },
    "versions": [
     {
-     "version": "0.14.0",
-     "publishTimestamp": 1794490878,
+     "version": "0.16.1",
+     "publishTimestamp": 1797814525,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -178140,8 +178350,8 @@
    },
    "versions": [
     {
-     "version": "0.6.0",
-     "publishTimestamp": 1797750266,
+     "version": "0.7.0",
+     "publishTimestamp": 1797768015,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -178226,8 +178436,8 @@
    },
    "versions": [
     {
-     "version": "1.0.10",
-     "publishTimestamp": 1797687259,
+     "version": "1.0.11",
+     "publishTimestamp": 1797816134,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -178516,8 +178726,8 @@
    },
    "versions": [
     {
-     "version": "0.2.16",
-     "publishTimestamp": 1796716633,
+     "version": "0.2.17",
+     "publishTimestamp": 1797819101,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -178806,8 +179016,8 @@
    },
    "versions": [
     {
-     "version": "0.3.0",
-     "publishTimestamp": 1797594497,
+     "version": "0.6.0",
+     "publishTimestamp": 1797778575,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -179729,8 +179939,8 @@
    "homepage": "https://github.com/zeusxx/dsh-prompt-reader",
    "author": "zeusxx",
    "description": {
-    "en": "Read sent messages as Markdown, check one prompt’s source and switch individual text blocks to monospace.",
-    "zh": "在已发消息中阅读 Markdown，按条查看提示词源码，单独把原文块切换为等宽字体。"
+    "en": "Prompt Reader renders Markdown tables, lists and code blocks in sent messages. Read long prompts in full, check the source of individual user messages or switch one text block to monospace.",
+    "zh": "Prompt Reader 在用户消息气泡里按 Markdown 渲染表格、列表和代码块。回看已发消息时，长提示词全文展开，可按条查看提示词源码，原文块能单独切换为等宽字体。"
    },
    "repository": {
     "url": "https://github.com/zeusxx/dsh-prompt-reader"
@@ -180271,8 +180481,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797557608,
+     "version": "0.1.9",
+     "publishTimestamp": 1797838705,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -180540,8 +180750,8 @@
    },
    "versions": [
     {
-     "version": "0.6.8",
-     "publishTimestamp": 1797414844,
+     "version": "0.7.0",
+     "publishTimestamp": 1797844087,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -181412,8 +181622,8 @@
    },
    "versions": [
     {
-     "version": "0.6.4",
-     "publishTimestamp": 1797749448,
+     "version": "0.6.5",
+     "publishTimestamp": 1797765178,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -181470,8 +181680,8 @@
    },
    "versions": [
     {
-     "version": "0.2.5",
-     "publishTimestamp": 1792767571,
+     "version": "0.2.6",
+     "publishTimestamp": 1797779124,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -181673,8 +181883,8 @@
    },
    "versions": [
     {
-     "version": "1.3.0",
-     "publishTimestamp": 1797302411,
+     "version": "2.1.0",
+     "publishTimestamp": 1797825091,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -183274,8 +183484,8 @@
    },
    "versions": [
     {
-     "version": "0.14.1",
-     "publishTimestamp": 1797752650,
+     "version": "0.14.3",
+     "publishTimestamp": 1797835471,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -183419,8 +183629,8 @@
    },
    "versions": [
     {
-     "version": "0.10.15",
-     "publishTimestamp": 1797293168,
+     "version": "0.10.16",
+     "publishTimestamp": 1797828039,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -184530,8 +184740,8 @@
    },
    "versions": [
     {
-     "version": "0.7.15",
-     "publishTimestamp": 1797487377,
+     "version": "0.7.18",
+     "publishTimestamp": 1797827604,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -184617,8 +184827,8 @@
    },
    "versions": [
     {
-     "version": "3.3.0",
-     "publishTimestamp": 1797738836,
+     "version": "3.4.1",
+     "publishTimestamp": 1797782403,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -185058,8 +185268,8 @@
    },
    "versions": [
     {
-     "version": "1.1.6",
-     "publishTimestamp": 1797506218,
+     "version": "1.1.8",
+     "publishTimestamp": 1797775777,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -186726,8 +186936,8 @@
    },
    "versions": [
     {
-     "version": "0.6.1",
-     "publishTimestamp": 1797713063,
+     "version": "0.6.2",
+     "publishTimestamp": 1797779105,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -188043,8 +188253,8 @@
    },
    "versions": [
     {
-     "version": "1.12.2",
-     "publishTimestamp": 1797579495,
+     "version": "1.12.3",
+     "publishTimestamp": 1797823407,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -188104,8 +188314,8 @@
    },
    "versions": [
     {
-     "version": "0.9.4",
-     "publishTimestamp": 1797384040,
+     "version": "0.9.5",
+     "publishTimestamp": 1797766130,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -189636,8 +189846,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797691430,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838610,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -190428,8 +190638,8 @@
    },
    "versions": [
     {
-     "version": "1.0.5",
-     "publishTimestamp": 1797696662,
+     "version": "1.0.6",
+     "publishTimestamp": 1797766539,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -190982,8 +191192,8 @@
    },
    "versions": [
     {
-     "version": "0.15.4",
-     "publishTimestamp": 1797749366,
+     "version": "0.15.5",
+     "publishTimestamp": 1797765207,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -191452,8 +191662,8 @@
    },
    "versions": [
     {
-     "version": "0.2.2",
-     "publishTimestamp": 1796974807,
+     "version": "0.3.0",
+     "publishTimestamp": 1797841515,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -191597,8 +191807,8 @@
    },
    "versions": [
     {
-     "version": "1.4.1",
-     "publishTimestamp": 1797255722,
+     "version": "1.4.2",
+     "publishTimestamp": 1797781712,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -193126,8 +193336,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797557599,
+     "version": "0.1.9",
+     "publishTimestamp": 1797838793,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -193424,8 +193634,8 @@
    },
    "versions": [
     {
-     "version": "2.2.4",
-     "publishTimestamp": 1797486590,
+     "version": "2.2.5",
+     "publishTimestamp": 1797841350,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -194036,8 +194246,8 @@
    },
    "versions": [
     {
-     "version": "0.8.0",
-     "publishTimestamp": 1797745232,
+     "version": "0.8.39",
+     "publishTimestamp": 1797838096,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -195025,8 +195235,8 @@
    },
    "versions": [
     {
-     "version": "0.3.24",
-     "publishTimestamp": 1796634463,
+     "version": "0.3.25",
+     "publishTimestamp": 1797767991,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -195170,8 +195380,8 @@
    },
    "versions": [
     {
-     "version": "3.3.0",
-     "publishTimestamp": 1797208652,
+     "version": "3.4.0",
+     "publishTimestamp": 1797818074,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -195347,8 +195557,8 @@
    },
    "versions": [
     {
-     "version": "0.7.5",
-     "publishTimestamp": 1794414245,
+     "version": "0.8.0",
+     "publishTimestamp": 1797760265,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -195814,8 +196024,8 @@
    },
    "versions": [
     {
-     "version": "0.2.4",
-     "publishTimestamp": 1795513325,
+     "version": "0.3.1",
+     "publishTimestamp": 1797786557,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -198343,8 +198553,8 @@
    },
    "versions": [
     {
-     "version": "0.2.5",
-     "publishTimestamp": 1797673093,
+     "version": "0.2.8",
+     "publishTimestamp": 1797783386,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -198459,8 +198669,8 @@
    },
    "versions": [
     {
-     "version": "0.3.0",
-     "publishTimestamp": 1797224735,
+     "version": "0.3.1",
+     "publishTimestamp": 1797270743,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -200527,8 +200737,8 @@
    },
    "versions": [
     {
-     "version": "0.6.2",
-     "publishTimestamp": 1797139834,
+     "version": "0.6.3",
+     "publishTimestamp": 1797779898,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -201367,8 +201577,8 @@
    },
    "versions": [
     {
-     "version": "0.6.4",
-     "publishTimestamp": 1797472710,
+     "version": "0.6.5",
+     "publishTimestamp": 1797842376,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -201628,8 +201838,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797557619,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838794,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -201834,8 +202044,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797558552,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838930,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -202014,8 +202224,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797557601,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838807,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -203060,8 +203270,8 @@
    },
    "versions": [
     {
-     "version": "1.6.47",
-     "publishTimestamp": 1797421895,
+     "version": "1.6.48",
+     "publishTimestamp": 1797837519,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -203611,8 +203821,8 @@
    },
    "versions": [
     {
-     "version": "1.8.1",
-     "publishTimestamp": 1796150561,
+     "version": "1.8.2",
+     "publishTimestamp": 1797790520,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -203698,8 +203908,8 @@
    },
    "versions": [
     {
-     "version": "0.5.3",
-     "publishTimestamp": 1797707345,
+     "version": "0.5.5",
+     "publishTimestamp": 1797828298,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -204667,8 +204877,8 @@
    },
    "versions": [
     {
-     "version": "2.5.1",
-     "publishTimestamp": 1797671306,
+     "version": "2.5.2",
+     "publishTimestamp": 1797848603,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -205688,8 +205898,8 @@
    },
    "versions": [
     {
-     "version": "0.0.6",
-     "publishTimestamp": 1797581590,
+     "version": "0.0.9",
+     "publishTimestamp": 1797831196,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -205746,8 +205956,8 @@
    },
    "versions": [
     {
-     "version": "1.4.0",
-     "publishTimestamp": 1791789625,
+     "version": "1.6.0",
+     "publishTimestamp": 1797523383,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -206036,8 +206246,8 @@
    },
    "versions": [
     {
-     "version": "2.3.2",
-     "publishTimestamp": 1797588806,
+     "version": "2.5.0",
+     "publishTimestamp": 1797841573,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -206184,8 +206394,8 @@
    },
    "versions": [
     {
-     "version": "0.6.11",
-     "publishTimestamp": 1797422448,
+     "version": "0.6.12",
+     "publishTimestamp": 1797777027,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -206730,16 +206940,16 @@
    "homepage": "https://github.com/Skynet-Club/skynet-prompt/tree/main/adapters/dsh-plugin",
    "author": "Skynet-Club",
    "description": {
-    "en": "Adds a prompt picker to the DSH composer that browses 99 sourced prompts by scene and inserts the Chinese or English text at the cursor.",
-    "zh": "在 DSH 输入框加入提示词选择器，按场景浏览 99 条带出处的提示词，把中文或英文正文补到光标处。"
+    "en": "Adds a prompt picker to the DSH composer with 106 sourced prompts in 10 scenes, inserts the Chinese or English text at the cursor, and opens the local prompt admin with Manage prompts. Note: registers HTTP routes without DSH route admission.",
+    "zh": "在 DSH 输入框加入提示词选择器，按 10 个场景浏览 106 条带出处的提示词，把中文或英文正文补到光标处，并可从「管理提示词」打开本地后台。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
    },
    "repository": {
     "url": "https://github.com/Skynet-Club/skynet-prompt/tree/main/adapters/dsh-plugin"
    },
    "versions": [
     {
-     "version": "0.4.0",
-     "publishTimestamp": 1797734343,
+     "version": "0.5.0",
+     "publishTimestamp": 1797840063,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -207147,8 +207357,8 @@
    },
    "versions": [
     {
-     "version": "1.0.2",
-     "publishTimestamp": 1797479035,
+     "version": "1.0.4",
+     "publishTimestamp": 1797835656,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -207678,8 +207888,8 @@
    },
    "versions": [
     {
-     "version": "0.15.1",
-     "publishTimestamp": 1794377466,
+     "version": "0.15.2",
+     "publishTimestamp": 1797848819,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -208154,8 +208364,8 @@
    },
    "versions": [
     {
-     "version": "0.1.1",
-     "publishTimestamp": 1797632551,
+     "version": "0.1.2",
+     "publishTimestamp": 1797768395,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -208450,8 +208660,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1796866935,
+     "version": "0.1.1",
+     "publishTimestamp": 1797833881,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -209033,8 +209243,8 @@
    },
    "versions": [
     {
-     "version": "0.7.6",
-     "publishTimestamp": 1797757163,
+     "version": "0.8.0",
+     "publishTimestamp": 1797796096,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -209123,8 +209333,8 @@
    },
    "versions": [
     {
-     "version": "0.4.16",
-     "publishTimestamp": 1796452063,
+     "version": "0.4.17",
+     "publishTimestamp": 1797748538,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -210362,8 +210572,8 @@
    },
    "versions": [
     {
-     "version": "1.16.4",
-     "publishTimestamp": 1797299632,
+     "version": "1.16.6",
+     "publishTimestamp": 1797842773,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -210420,8 +210630,8 @@
    },
    "versions": [
     {
-     "version": "0.3.19",
-     "publishTimestamp": 1797516374,
+     "version": "0.3.20",
+     "publishTimestamp": 1797848827,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -211322,8 +211532,8 @@
    },
    "versions": [
     {
-     "version": "0.16.101",
-     "publishTimestamp": 1797589290,
+     "version": "0.16.102",
+     "publishTimestamp": 1797769092,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -211702,8 +211912,8 @@
    },
    "versions": [
     {
-     "version": "0.4.3",
-     "publishTimestamp": 1796706042,
+     "version": "0.4.5",
+     "publishTimestamp": 1797776618,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -213184,8 +213394,8 @@
    },
    "versions": [
     {
-     "version": "0.6.36",
-     "publishTimestamp": 1796538061,
+     "version": "0.6.41",
+     "publishTimestamp": 1797438622,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -213213,8 +213423,8 @@
    },
    "versions": [
     {
-     "version": "0.2.1",
-     "publishTimestamp": 1797693713,
+     "version": "0.2.2",
+     "publishTimestamp": 1797832511,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -213271,8 +213481,8 @@
    },
    "versions": [
     {
-     "version": "1.9.21",
-     "publishTimestamp": 1797740268,
+     "version": "1.9.24",
+     "publishTimestamp": 1797848943,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -213361,8 +213571,8 @@
    },
    "versions": [
     {
-     "version": "1.12.0",
-     "publishTimestamp": 1797731963,
+     "version": "1.12.1",
+     "publishTimestamp": 1797819847,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -214321,8 +214531,8 @@
    },
    "versions": [
     {
-     "version": "1.9.0",
-     "publishTimestamp": 1796796992,
+     "version": "1.10.0",
+     "publishTimestamp": 1797823268,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -214530,8 +214740,8 @@
    },
    "versions": [
     {
-     "version": "0.8.110",
-     "publishTimestamp": 1797755240,
+     "version": "0.8.119",
+     "publishTimestamp": 1797786335,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -214957,8 +215167,8 @@
    "homepage": "https://github.com/Pudge1996/dsh-task-feedback",
    "author": "Pudge1996",
    "description": {
-    "en": "Live session status on the browser tab favicon with sound notifications for pending input and completed tasks.",
-    "zh": "浏览器标签页 Favicon 实时回显会话状态，并支持需介入/已完成时的音效提示。"
+    "en": "Live session status on the browser tab favicon with sound notifications for pending input and completed tasks. For DSH 0.3.x.",
+    "zh": "浏览器标签页 Favicon 实时回显会话状态，并支持需介入/已完成时的音效提示。适用于 DSH 0.3.x。"
    },
    "repository": {
     "url": "https://github.com/Pudge1996/dsh-task-feedback"
@@ -215110,8 +215320,8 @@
    },
    "versions": [
     {
-     "version": "0.2.13",
-     "publishTimestamp": 1797254019,
+     "version": "0.2.15",
+     "publishTimestamp": 1797783464,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -216946,8 +217156,8 @@
    },
    "versions": [
     {
-     "version": "1.4.2",
-     "publishTimestamp": 1797074535,
+     "version": "1.5.0",
+     "publishTimestamp": 1797848833,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -217004,8 +217214,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1797691520,
+     "version": "0.1.8",
+     "publishTimestamp": 1797838567,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -217959,8 +218169,8 @@
    },
    "versions": [
     {
-     "version": "0.17.5",
-     "publishTimestamp": 1797622147,
+     "version": "0.18.1",
+     "publishTimestamp": 1797833648,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -218017,8 +218227,8 @@
    },
    "versions": [
     {
-     "version": "1.3.8",
-     "publishTimestamp": 1797661795,
+     "version": "1.3.9",
+     "publishTimestamp": 1797835230,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -219305,8 +219515,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797697915,
+     "version": "0.1.9",
+     "publishTimestamp": 1797838952,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -219598,8 +219808,8 @@
    },
    "versions": [
     {
-     "version": "1.0.7",
-     "publishTimestamp": 1792595403,
+     "version": "1.0.8",
+     "publishTimestamp": 1797775666,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -221761,8 +221971,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797691446,
+     "version": "0.1.9",
+     "publishTimestamp": 1797838874,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -221822,8 +222032,8 @@
    },
    "versions": [
     {
-     "version": "2.8.1",
-     "publishTimestamp": 1797625256,
+     "version": "2.8.2",
+     "publishTimestamp": 1797838858,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -221970,8 +222180,8 @@
    },
    "versions": [
     {
-     "version": "1.2.6",
-     "publishTimestamp": 1797170000,
+     "version": "1.2.7",
+     "publishTimestamp": 1797774390,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -221999,8 +222209,8 @@
    },
    "versions": [
     {
-     "version": "1.4.3",
-     "publishTimestamp": 1797672383,
+     "version": "1.4.4",
+     "publishTimestamp": 1797845322,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -222434,8 +222644,8 @@
    },
    "versions": [
     {
-     "version": "0.3.27",
-     "publishTimestamp": 1797601692,
+     "version": "0.3.31",
+     "publishTimestamp": 1797823825,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -223017,8 +223227,8 @@
    },
    "versions": [
     {
-     "version": "0.2.0",
-     "publishTimestamp": 1797095933,
+     "version": "0.3.1",
+     "publishTimestamp": 1797822471,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -223104,8 +223314,8 @@
    },
    "versions": [
     {
-     "version": "1.5.2",
-     "publishTimestamp": 1797694085,
+     "version": "1.5.3",
+     "publishTimestamp": 1797771292,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -223368,8 +223578,8 @@
    },
    "versions": [
     {
-     "version": "1.8.2",
-     "publishTimestamp": 1797427730,
+     "version": "1.8.3",
+     "publishTimestamp": 1797832541,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -224038,8 +224248,8 @@
    },
    "versions": [
     {
-     "version": "2.0.5",
-     "publishTimestamp": 1797584296,
+     "version": "2.1.0",
+     "publishTimestamp": 1797775654,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -224096,8 +224306,8 @@
    },
    "versions": [
     {
-     "version": "1.4.1",
-     "publishTimestamp": 1797560620,
+     "version": "1.4.2",
+     "publishTimestamp": 1797822312,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -224328,8 +224538,8 @@
    },
    "versions": [
     {
-     "version": "0.1.39",
-     "publishTimestamp": 1797590223,
+     "version": "0.1.40",
+     "publishTimestamp": 1797847492,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -224386,8 +224596,8 @@
    },
    "versions": [
     {
-     "version": "2.15.0",
-     "publishTimestamp": 1797700032,
+     "version": "2.16.0",
+     "publishTimestamp": 1797771490,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -225030,8 +225240,8 @@
    },
    "versions": [
     {
-     "version": "1.4.0",
-     "publishTimestamp": 1797407766,
+     "version": "1.4.1",
+     "publishTimestamp": 1797834619,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -225320,8 +225530,8 @@
    },
    "versions": [
     {
-     "version": "1.3.0",
-     "publishTimestamp": 1797572683,
+     "version": "1.3.1",
+     "publishTimestamp": 1797797136,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -225439,8 +225649,8 @@
    },
    "versions": [
     {
-     "version": "0.2.4",
-     "publishTimestamp": 1794191103,
+     "version": "0.2.5",
+     "publishTimestamp": 1797783503,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -225758,8 +225968,8 @@
    },
    "versions": [
     {
-     "version": "0.3.1",
-     "publishTimestamp": 1792483710,
+     "version": "0.5.0",
+     "publishTimestamp": 1797838600,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -226141,8 +226351,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1796621873,
+     "version": "0.2.0",
+     "publishTimestamp": 1797780690,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -226318,8 +226528,8 @@
    },
    "versions": [
     {
-     "version": "1.1.0",
-     "publishTimestamp": 1797744111,
+     "version": "1.1.1",
+     "publishTimestamp": 1797829611,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -227429,8 +227639,8 @@
    },
    "versions": [
     {
-     "version": "0.1.6",
-     "publishTimestamp": 1795513342,
+     "version": "0.2.0",
+     "publishTimestamp": 1797786589,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -227487,8 +227697,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797558471,
+     "version": "0.1.9",
+     "publishTimestamp": 1797839037,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -227569,8 +227779,8 @@
    "homepage": "https://github.com/Antipas/undohaven/tree/main/packages/plugin",
    "author": "Antipas",
    "description": {
-    "en": "Takes AES-256-GCM encrypted snapshots of the dsh home on start, on a timer and on dispose, pins the last snapshot before a dsh version change as a pre-upgrade snapshot, and shows status and the restore command in a settings tab; restore runs from the undohaven CLI after dsh quits. Unofficial.",
-    "zh": "在启动时、定时以及插件卸载时给 dsh 家目录做 AES-256-GCM 加密快照，dsh 版本变化时把上一份快照固定为升级前快照，设置页显示状态和恢复命令；恢复在 dsh 退出后由 undohaven CLI 执行。第三方插件。"
+    "en": "Unofficial third-party backup plugin that takes AES-256-GCM encrypted snapshots of the dsh home on start, on a timer and on dispose, pins the last snapshot before a dsh version change as a pre-upgrade snapshot for rollback and rescue, including before a dsh 0.3.0 upgrade, supports migration from those snapshots, and shows status and the restore command in a settings tab; restore runs from the undohaven CLI after dsh quits.",
+    "zh": "非官方第三方备份插件：在启动时、定时以及插件卸载时给 dsh 家目录做 AES-256-GCM 加密快照（backup），dsh 版本变化时把上一份快照固定为升级（upgrade）前快照，用于回滚（rollback）和救援（rescue），也可在 dsh 0.3.0 升级前备份以及迁移（migration）时使用，设置页显示状态和恢复命令；恢复在 dsh 退出后由 undohaven CLI 执行。"
    },
    "repository": {
     "url": "https://github.com/Antipas/undohaven/tree/main/packages/plugin"
@@ -227751,8 +227961,8 @@
    },
    "versions": [
     {
-     "version": "0.41.83",
-     "publishTimestamp": 1797579929,
+     "version": "0.41.84",
+     "publishTimestamp": 1797761674,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -227867,8 +228077,8 @@
    },
    "versions": [
     {
-     "version": "0.8.1",
-     "publishTimestamp": 1797488755,
+     "version": "0.8.2",
+     "publishTimestamp": 1797826103,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -228862,8 +229072,8 @@
    },
    "versions": [
     {
-     "version": "0.1.1",
-     "publishTimestamp": 1797563588,
+     "version": "0.1.2",
+     "publishTimestamp": 1797832121,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -228891,8 +229101,8 @@
    },
    "versions": [
     {
-     "version": "0.4.17",
-     "publishTimestamp": 1794896683,
+     "version": "0.4.18",
+     "publishTimestamp": 1797848005,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -229445,8 +229655,8 @@
    },
    "versions": [
     {
-     "version": "0.1.0",
-     "publishTimestamp": 1797496306,
+     "version": "0.2.1",
+     "publishTimestamp": 1797834047,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -230205,8 +230415,8 @@
    },
    "versions": [
     {
-     "version": "1.3.4",
-     "publishTimestamp": 1797397550,
+     "version": "1.3.7",
+     "publishTimestamp": 1797844812,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -232279,8 +232489,8 @@
    },
    "versions": [
     {
-     "version": "0.4.0",
-     "publishTimestamp": 1797341814,
+     "version": "0.4.1",
+     "publishTimestamp": 1797775646,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -232648,16 +232858,16 @@
    "homepage": "https://github.com/mcdottok/dsh-vscode-connect",
    "author": "mcdottok",
    "description": {
-    "en": "Connects DSH and VS Code for a Claude Code for VS Code style experience, continuing the same workspace and conversation right inside VS Code: install the DSH Coding Agent extension and the plugin discovers and connects automatically on the same Windows machine, or connect manually elsewhere by pasting the copied connection address.",
-    "zh": "把 DSH 和 VS Code 连接起来，提供类似 Claude Code for VS Code 的使用体验，直接在 VS Code 中接续同一工作区与同一会话：下载 VS Code 扩展 DSH Coding Agent，插件在 Windows 同机会自动发现并连接，其他平台可复制连接地址后手动连接。"
+    "en": "Connects DSH Desktop to the DSH Coding For Vscode extension so you can continue the same conversation in the same workspace. On Windows, both apps connect automatically on the same PC. On other platforms, paste the connection address into VS Code to connect manually.",
+    "zh": "配合 VS Code 扩展 DSH Coding For Vscode，在编辑器里继续 DSH Desktop 中同一工作区的对话。Windows 同机可自动连接，其他平台可将连接地址粘贴到 VS Code 中手动连接。"
    },
    "repository": {
     "url": "https://github.com/mcdottok/dsh-vscode-connect"
    },
    "versions": [
     {
-     "version": "0.1.16",
-     "publishTimestamp": 1797095213,
+     "version": "0.1.17",
+     "publishTimestamp": 1797761529,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -232685,8 +232895,8 @@
    },
    "versions": [
     {
-     "version": "1.1.16",
-     "publishTimestamp": 1797305531,
+     "version": "1.1.17",
+     "publishTimestamp": 1797841176,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -232714,8 +232924,8 @@
    },
    "versions": [
     {
-     "version": "0.54.1",
-     "publishTimestamp": 1797480975,
+     "version": "0.55.0",
+     "publishTimestamp": 1797837821,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -232772,8 +232982,8 @@
    },
    "versions": [
     {
-     "version": "0.6.2",
-     "publishTimestamp": 1797332768,
+     "version": "0.6.3",
+     "publishTimestamp": 1797763015,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -232946,8 +233156,8 @@
    },
    "versions": [
     {
-     "version": "0.3.10",
-     "publishTimestamp": 1797313799,
+     "version": "0.3.12",
+     "publishTimestamp": 1797831828,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -233384,8 +233594,8 @@
    },
    "versions": [
     {
-     "version": "0.1.14",
-     "publishTimestamp": 1797603389,
+     "version": "0.1.15",
+     "publishTimestamp": 1797821330,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -233622,8 +233832,8 @@
    },
    "versions": [
     {
-     "version": "2.1.0",
-     "publishTimestamp": 1797420754,
+     "version": "2.2.0",
+     "publishTimestamp": 1797820400,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -234878,8 +235088,8 @@
    },
    "versions": [
     {
-     "version": "0.2.2-rc.5",
-     "publishTimestamp": 1796200535,
+     "version": "0.3.0-rc.4",
+     "publishTimestamp": 1797836054,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -235603,8 +235813,8 @@
    },
    "versions": [
     {
-     "version": "0.2.4",
-     "publishTimestamp": 1797503641,
+     "version": "0.2.5",
+     "publishTimestamp": 1797833488,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -235632,8 +235842,8 @@
    },
    "versions": [
     {
-     "version": "0.1.7",
-     "publishTimestamp": 1797692295,
+     "version": "0.1.9",
+     "publishTimestamp": 1797838884,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -235751,8 +235961,8 @@
    },
    "versions": [
     {
-     "version": "0.5.0",
-     "publishTimestamp": 1797572488,
+     "version": "0.5.1",
+     "publishTimestamp": 1797769101,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -236421,8 +236631,8 @@
    },
    "versions": [
     {
-     "version": "1.10.0",
-     "publishTimestamp": 1796811939,
+     "version": "1.20.1",
+     "publishTimestamp": 1797817964,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -238231,8 +238441,8 @@
    },
    "versions": [
     {
-     "version": "0.2.8",
-     "publishTimestamp": 1797512757,
+     "version": "0.2.10",
+     "publishTimestamp": 1797838962,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -238991,8 +239201,8 @@
    },
    "versions": [
     {
-     "version": "0.9.26",
-     "publishTimestamp": 1797501793,
+     "version": "0.9.27",
+     "publishTimestamp": 1797820889,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -239490,8 +239700,8 @@
    },
    "versions": [
     {
-     "version": "0.4.6",
-     "publishTimestamp": 1797427879,
+     "version": "0.4.8",
+     "publishTimestamp": 1797763259,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -241210,8 +241420,8 @@
    },
    "versions": [
     {
-     "version": "0.4.3",
-     "publishTimestamp": 1797156140,
+     "version": "0.4.4",
+     "publishTimestamp": 1797157883,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -242347,8 +242557,8 @@
    },
    "versions": [
     {
-     "version": "0.6.27",
-     "publishTimestamp": 1797391487,
+     "version": "0.6.29",
+     "publishTimestamp": 1797821303,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -242376,8 +242586,8 @@
    },
    "versions": [
     {
-     "version": "3.5.5",
-     "publishTimestamp": 1797700905,
+     "version": "3.5.6",
+     "publishTimestamp": 1797812235,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -242585,8 +242795,8 @@
    },
    "versions": [
     {
-     "version": "2.1.3",
-     "publishTimestamp": 1797566918,
+     "version": "2.1.4",
+     "publishTimestamp": 1797818773,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -242646,8 +242856,8 @@
    },
    "versions": [
     {
-     "version": "0.1.4",
-     "publishTimestamp": 1796831906,
+     "version": "0.4.4",
+     "publishTimestamp": 1797768568,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -242678,8 +242888,8 @@
    },
    "versions": [
     {
-     "version": "5.10.0",
-     "publishTimestamp": 1797754966,
+     "version": "5.10.1",
+     "publishTimestamp": 1797848711,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -244395,8 +244605,8 @@
    },
    "versions": [
     {
-     "version": "1.2.0",
-     "publishTimestamp": 1797587230,
+     "version": "1.2.1",
+     "publishTimestamp": 1797784322,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -245132,8 +245342,8 @@
    },
    "versions": [
     {
-     "version": "1.88.6",
-     "publishTimestamp": 1797711185,
+     "version": "1.88.8",
+     "publishTimestamp": 1797838639,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -245399,8 +245609,8 @@
    },
    "versions": [
     {
-     "version": "0.11.1",
-     "publishTimestamp": 1794425081,
+     "version": "0.11.2",
+     "publishTimestamp": 1797838377,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -245457,8 +245667,8 @@
    },
    "versions": [
     {
-     "version": "1.0.2",
-     "publishTimestamp": 1797560938,
+     "version": "1.0.3",
+     "publishTimestamp": 1797836844,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -245544,8 +245754,8 @@
    },
    "versions": [
     {
-     "version": "3.3.3",
-     "publishTimestamp": 1797735335,
+     "version": "3.4.1",
+     "publishTimestamp": 1797835274,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -246652,8 +246862,8 @@
    },
    "versions": [
     {
-     "version": "1.1.4",
-     "publishTimestamp": 1797594065,
+     "version": "1.1.5",
+     "publishTimestamp": 1797777095,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -246974,8 +247184,8 @@
    },
    "versions": [
     {
-     "version": "6.41.45",
-     "publishTimestamp": 1797734816,
+     "version": "6.41.55",
+     "publishTimestamp": 1797848045,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -247229,16 +247439,16 @@
    "homepage": "https://github.com/silverwolf2me/dsh-memo",
    "author": "silverwolf2me",
    "description": {
-    "en": "Token-efficient MEMO navigator for DSH: outline, sections, multi-term search, project cards, quick tables and safe append, without loading the whole file. Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
-    "zh": "按需查 MEMO.md：目录、按节、多词搜索、项目卡、速查表、追加；右上角面板显示每次查询省了多少 token。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
+    "en": "Token-efficient MEMO navigator for DSH: outline, sections, multi-term search, project cards, quick tables and safe append without loading the whole file. Includes a Self-memo neon widget: click to review the current conversation, auto-record reusable lessons into the right MEMO section, and ask whether to save the project/task into a cross-workspace searchable Self-memo record library (selfmemo_save, selfmemo_search, selfmemo_list). Its HTTP routes have no DSH access check, so a web page open in your browser could call them.",
+    "zh": "按需查 MEMO.md：目录、按节、多词搜索、项目卡、速查表、追加；右上角面板显示每次查询省了多少 token。自带 Self-memo 霓虹挂件：点一下复盘当前对话，自动把可复用经验写进 MEMO 合适位置，并询问是否把项目/任务信息存入跨工作区可检索的 Self-memo 记录库（selfmemo_save / selfmemo_search / selfmemo_list）。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。"
    },
    "repository": {
     "url": "https://github.com/silverwolf2me/dsh-memo"
    },
    "versions": [
     {
-     "version": "0.3.1",
-     "publishTimestamp": 1796492178,
+     "version": "0.4.0",
+     "publishTimestamp": 1797789598,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -247327,8 +247537,8 @@
    },
    "versions": [
     {
-     "version": "0.3.3",
-     "publishTimestamp": 1792249283,
+     "version": "0.3.4",
+     "publishTimestamp": 1797835506,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -247588,8 +247798,8 @@
    },
    "versions": [
     {
-     "version": "0.36.0",
-     "publishTimestamp": 1797752927,
+     "version": "0.37.0",
+     "publishTimestamp": 1797758025,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -247986,16 +248196,16 @@
    "homepage": "https://github.com/hnscdg/mst-tira-checkin-usage",
    "author": "hnscdg",
    "description": {
-    "en": "DSH sidebar plugin that runs daily check-in, shows credit balances and registers model providers for Trae, WorkBuddy, MiniMax Code, TeleAgent, DuMate, AutoClaw and Zhipu Qingyan. Trae, MiniMax Code, Zhipu Qingyan and TeleAgent work out of the box; WorkBuddy reuses the local credential vault of dsh-connect-workbuddy or accepts a pasted token; DuMate adds daily login-bonus check-in and credit balance from the BCE console; AutoClaw reads credits from its asset endpoint and its check-in has to be done in the client. Note: registers HTTP routes without DSH route admission.",
-    "zh": "DSH 侧栏插件：完成每日签到、积分查看，并把已接入模型的平台注册成可选模型，支持 Trae、WorkBuddy、MiniMax Code、TeleAgent、DuMate、AutoClaw、智谱清言。Trae、MiniMax Code、智谱清言、TeleAgent 开箱可用；WorkBuddy 复用 dsh-connect-workbuddy 的本地凭据库或手动粘贴令牌；DuMate 支持每日登录签到领积分与可用积分查询（走 BCE 控制台登录态）；AutoClaw 可读积分，签到需在其客户端完成。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
+    "en": "DSH sidebar plugin that runs daily check-in, shows credit balances and registers model providers for Trae, WorkBuddy, MiniMax Code and Zhipu Qingyan, while TeleAgent, DuMate, AutoClaw and Sensetime Xiaohuanxiong offer check-in and credits only. Trae, MiniMax Code and Zhipu Qingyan work out of the box; WorkBuddy reuses the local credential vault of dsh-connect-workbuddy or accepts a pasted token; DuMate adds daily login-bonus check-in and credit balance from the BCE console; AutoClaw reads credits from its asset endpoint and its check-in has to be done in the client; TeleAgent supports daily check-in and credit balance; Xiaohuanxiong sends a login heartbeat to confirm the daily quota grant and extends it to 7 days, plus credit balance and bills. TeleAgent and Xiaohuanxiong do not offer model access because the vendors rate-limit or ban non-client calls; use the official app for models. Note: registers HTTP routes without DSH route admission.",
+    "zh": "DSH 侧栏插件：完成每日签到、积分查看，并把已接入模型的平台注册成可选模型，支持 Trae、WorkBuddy、MiniMax Code、智谱清言（模型 + 签到积分），以及 TeleAgent、DuMate、AutoClaw、商汤小浣熊（仅签到与积分）。Trae、MiniMax Code、智谱清言开箱可用；WorkBuddy 复用 dsh-connect-workbuddy 的本地凭据库或手动粘贴令牌；DuMate 支持每日登录签到领积分与可用积分查询（走 BCE 控制台登录态）；AutoClaw 可读积分，签到需在其客户端完成；TeleAgent 支持每日打卡领积分与积分余额查询；商汤小浣熊用登录心跳确认每日额度到账并续期 7 天，另可查积分余额与流水——TeleAgent 与商汤小浣熊因官方对非客户端调用模型有限流/封号限制，不提供模型使用，请用官方 App。注：注册了未接入 DSH 路由准入的 HTTP 路由。"
    },
    "repository": {
     "url": "https://github.com/hnscdg/mst-tira-checkin-usage"
    },
    "versions": [
     {
-     "version": "0.3.2",
-     "publishTimestamp": 1797735975,
+     "version": "0.3.3",
+     "publishTimestamp": 1797768985,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248283,8 +248493,8 @@
    },
    "versions": [
     {
-     "version": "1.0.0",
-     "publishTimestamp": 1797587221,
+     "version": "1.1.0",
+     "publishTimestamp": 1797822718,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248486,8 +248696,8 @@
    },
    "versions": [
     {
-     "version": "0.8.12",
-     "publishTimestamp": 1797649971,
+     "version": "0.8.13",
+     "publishTimestamp": 1797834382,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248515,8 +248725,8 @@
    },
    "versions": [
     {
-     "version": "0.1.5",
-     "publishTimestamp": 1797362682,
+     "version": "0.1.7",
+     "publishTimestamp": 1797830428,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248544,8 +248754,8 @@
    },
    "versions": [
     {
-     "version": "0.2.13-omni.6",
-     "publishTimestamp": 1797586794,
+     "version": "0.2.13-omni.8",
+     "publishTimestamp": 1797830791,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248573,8 +248783,8 @@
    },
    "versions": [
     {
-     "version": "1.0.0-rc.6",
-     "publishTimestamp": 1797364760,
+     "version": "1.0.0-rc.7",
+     "publishTimestamp": 1797774602,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248718,8 +248928,8 @@
    },
    "versions": [
     {
-     "version": "1.2.7",
-     "publishTimestamp": 1793482823,
+     "version": "1.2.11",
+     "publishTimestamp": 1797778451,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -248805,8 +249015,8 @@
    },
    "versions": [
     {
-     "version": "1.1.0",
-     "publishTimestamp": 1797368914,
+     "version": "1.1.2",
+     "publishTimestamp": 1797797850,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -249870,8 +250080,8 @@
    },
    "versions": [
     {
-     "version": "0.6.2",
-     "publishTimestamp": 1797690686,
+     "version": "0.6.4",
+     "publishTimestamp": 1797841283,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -250421,8 +250631,8 @@
    },
    "versions": [
     {
-     "version": "0.2.1",
-     "publishTimestamp": 1797684609,
+     "version": "0.2.2",
+     "publishTimestamp": 1797797052,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
@@ -250914,8 +251124,8 @@
    },
    "versions": [
     {
-     "version": "0.4.26",
-     "publishTimestamp": 1797700280,
+     "version": "0.4.31",
+     "publishTimestamp": 1797827879,
      "source": {
       "type": "npm",
       "registry": "https://registry.npmmirror.com"
